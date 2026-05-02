@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "description": "Daily practice questions mapped to the 45-Day Placement Roadmap for Dhairya Gothi",
+    "sources": ["Striver's SDE Sheet (TUF)", "NeetCode 150", "Love Babbar 450", "Blind 75", "Company-tagged LeetCode"],
+    "format": "2 LeetCode + 1 Codeforces per day, ordered basic → advanced",
+    "last_updated": "2026-05-02"
+  },
+  "days": [
+    {
+      "day": 1, "topic": "Two Pointers Technique",
+      "questions": [
+        { "platform": "LeetCode", "id": 167, "title": "Two Sum II - Input Array Is Sorted", "difficulty": "Medium", "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/", "companies": ["Amazon", "Microsoft", "Adobe"], "note": "Classic left-right two pointer on sorted array; O(1) space" },
+        { "platform": "LeetCode", "id": 15, "title": "3Sum", "difficulty": "Medium", "url": "https://leetcode.com/problems/3sum/", "companies": ["Google", "Amazon", "Microsoft", "Facebook"], "note": "Fix one element, two-pointer on rest; dedup is the tricky part" },
+        { "platform": "Codeforces", "id": "381A", "title": "Sereja and Suffixes", "difficulty": "1200", "url": "https://codeforces.com/problemset/problem/381/A", "note": "Warm-up: array traversal + max tracking" }
+      ]
+    },
+    {
+      "day": 2, "topic": "Sliding Window Technique",
+      "questions": [
+        { "platform": "LeetCode", "id": 3, "title": "Longest Substring Without Repeating Characters", "difficulty": "Medium", "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/", "companies": ["Amazon", "Microsoft", "Bloomberg", "Google"], "note": "Variable window; HashSet or array of size 128" },
+        { "platform": "LeetCode", "id": 76, "title": "Minimum Window Substring", "difficulty": "Hard", "url": "https://leetcode.com/problems/minimum-window-substring/", "companies": ["Facebook", "Amazon", "Google", "Uber"], "note": "Classic hard sliding window; need/have counter pattern" },
+        { "platform": "Codeforces", "id": "676C", "title": "Vasya and String", "difficulty": "1400", "url": "https://codeforces.com/problemset/problem/676/C", "note": "Sliding window on strings — count zeros in window" }
+      ]
+    },
+    {
+      "day": 3, "topic": "Prefix Sum & Kadane's Algorithm",
+      "questions": [
+        { "platform": "LeetCode", "id": 53, "title": "Maximum Subarray (Kadane's)", "difficulty": "Medium", "url": "https://leetcode.com/problems/maximum-subarray/", "companies": ["Amazon", "Microsoft", "Apple", "Google"], "note": "Must-know; also know divide & conquer O(N logN) approach" },
+        { "platform": "LeetCode", "id": 560, "title": "Subarray Sum Equals K", "difficulty": "Medium", "url": "https://leetcode.com/problems/subarray-sum-equals-k/", "companies": ["Facebook", "Google", "Amazon", "Oracle"], "note": "Prefix sum + HashMap; initialize map[0]=1" },
+        { "platform": "Codeforces", "id": "433B", "title": "Kuriyama Mirai's Stones", "difficulty": "1300", "url": "https://codeforces.com/problemset/problem/433/B", "note": "Prefix sum on sorted groups — good warmup" }
+      ]
+    },
+    {
+      "day": 4, "topic": "Sorting Algorithms",
+      "questions": [
+        { "platform": "LeetCode", "id": 56, "title": "Merge Intervals", "difficulty": "Medium", "url": "https://leetcode.com/problems/merge-intervals/", "companies": ["Google", "Facebook", "Amazon", "Microsoft"], "note": "Sort by start time, greedily merge overlapping" },
+        { "platform": "LeetCode", "id": 215, "title": "Kth Largest Element in an Array", "difficulty": "Medium", "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/", "companies": ["Facebook", "Amazon", "Google", "Microsoft"], "note": "QuickSelect avg O(N); know both QuickSelect and min-heap approaches" },
+        { "platform": "Codeforces", "id": "1083A", "title": "The Fair Nut and the Best Path", "difficulty": "1200", "url": "https://codeforces.com/problemset/problem/1083/A", "note": "Sorting + greedy — beginner level" }
+      ]
+    },
+    {
+      "day": 5, "topic": "Binary Search Classic",
+      "questions": [
+        { "platform": "LeetCode", "id": 33, "title": "Search in Rotated Sorted Array", "difficulty": "Medium", "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/", "companies": ["Amazon", "Microsoft", "Google", "Facebook"], "note": "Determine which half is sorted, then decide search side" },
+        { "platform": "LeetCode", "id": 34, "title": "Find First and Last Position of Element", "difficulty": "Medium", "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/", "companies": ["Amazon", "Microsoft", "Bloomberg"], "note": "Lower bound + upper bound — two separate binary searches" },
+        { "platform": "Codeforces", "id": "1201C", "title": "Maximum Median", "difficulty": "1500", "url": "https://codeforces.com/problemset/problem/1201/C", "note": "Binary search on answer — maximize median" }
+      ]
+    },
+    {
+      "day": 6, "topic": "Binary Search on Answers",
+      "questions": [
+        { "platform": "LeetCode", "id": 875, "title": "Koko Eating Bananas", "difficulty": "Medium", "url": "https://leetcode.com/problems/koko-eating-bananas/", "companies": ["Amazon", "Google"], "note": "BS on speed 1..max(piles); feasibility = can finish in H hours" },
+        { "platform": "LeetCode", "id": 1011, "title": "Capacity to Ship Packages Within D Days", "difficulty": "Medium", "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/", "companies": ["Amazon"], "note": "BS on capacity; very similar pattern to Koko" },
+        { "platform": "Codeforces", "id": "460C", "title": "Present", "difficulty": "1500", "url": "https://codeforces.com/problemset/problem/460/C", "note": "Binary search on answer — split array into K segments" }
+      ]
+    },
+    {
+      "day": 7, "topic": "Hashing Patterns",
+      "questions": [
+        { "platform": "LeetCode", "id": 128, "title": "Longest Consecutive Sequence", "difficulty": "Medium", "url": "https://leetcode.com/problems/longest-consecutive-sequence/", "companies": ["Google", "Facebook", "Amazon"], "note": "HashSet; only start chain from smallest number (x-1 not in set)" },
+        { "platform": "LeetCode", "id": 49, "title": "Group Anagrams", "difficulty": "Medium", "url": "https://leetcode.com/problems/group-anagrams/", "companies": ["Amazon", "Facebook", "Microsoft", "Google"], "note": "Sort each string as key OR char-frequency tuple as key" },
+        { "platform": "Codeforces", "id": "4C", "title": "Registration System", "difficulty": "1300", "url": "https://codeforces.com/problemset/problem/4/C", "note": "HashMap frequency counting — direct application" }
+      ]
+    },
+    {
+      "day": 8, "topic": "Bit Manipulation",
+      "questions": [
+        { "platform": "LeetCode", "id": 136, "title": "Single Number", "difficulty": "Easy", "url": "https://leetcode.com/problems/single-number/", "companies": ["Amazon", "Apple", "Microsoft"], "note": "XOR all elements; duplicates cancel (a^a=0)" },
+        { "platform": "LeetCode", "id": 338, "title": "Counting Bits", "difficulty": "Easy", "url": "https://leetcode.com/problems/counting-bits/", "companies": ["Amazon", "Google"], "note": "dp[i] = dp[i >> 1] + (i & 1); elegant DP + bit trick" },
+        { "platform": "Codeforces", "id": "1456B", "title": "XOR-ranges", "difficulty": "1400", "url": "https://codeforces.com/problemset/problem/1456/B", "note": "XOR properties — prefix XOR pattern" }
+      ]
+    },
+    {
+      "day": 9, "topic": "Stacks — Fundamentals & Monotonic",
+      "questions": [
+        { "platform": "LeetCode", "id": 20, "title": "Valid Parentheses", "difficulty": "Easy", "url": "https://leetcode.com/problems/valid-parentheses/", "companies": ["Amazon", "Google", "Microsoft", "Bloomberg"], "note": "Push open, check close vs top — most common interview warmup" },
+        { "platform": "LeetCode", "id": 739, "title": "Daily Temperatures", "difficulty": "Medium", "url": "https://leetcode.com/problems/daily-temperatures/", "companies": ["Google", "Amazon", "Facebook"], "note": "Monotonic decreasing stack; store indices not values" },
+        { "platform": "Codeforces", "id": "797C", "title": "Minimal String", "difficulty": "1500", "url": "https://codeforces.com/problemset/problem/797/C", "note": "Stack-based string building" }
+      ]
+    },
+    {
+      "day": 10, "topic": "Stacks Advanced — Histogram & Rain Water",
+      "questions": [
+        { "platform": "LeetCode", "id": 84, "title": "Largest Rectangle in Histogram", "difficulty": "Hard", "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/", "companies": ["Amazon", "Google", "Microsoft", "Goldman Sachs"], "note": "Monotonic stack; area = height × (right_boundary - left_boundary - 1)" },
+        { "platform": "LeetCode", "id": 42, "title": "Trapping Rain Water", "difficulty": "Hard", "url": "https://leetcode.com/problems/trapping-rain-water/", "companies": ["Amazon", "Google", "Microsoft", "Facebook"], "note": "Two-pointer O(1) space — leftMax, rightMax; stack approach also valid" },
+        { "platform": "Codeforces", "id": "5E", "title": "Bindian Signalizing", "difficulty": "2000", "url": "https://codeforces.com/problemset/problem/5/E", "note": "Circular monotonic stack — advanced" }
+      ]
+    },
+    {
+      "day": 11, "topic": "Queues & Heaps",
+      "questions": [
+        { "platform": "LeetCode", "id": 23, "title": "Merge K Sorted Lists", "difficulty": "Hard", "url": "https://leetcode.com/problems/merge-k-sorted-lists/", "companies": ["Amazon", "Google", "Facebook", "Microsoft"], "note": "Min-heap of (val, list_idx); O(N log K)" },
+        { "platform": "LeetCode", "id": 295, "title": "Find Median from Data Stream", "difficulty": "Hard", "url": "https://leetcode.com/problems/find-median-from-data-stream/", "companies": ["Amazon", "Google", "Microsoft"], "note": "Two heaps: max-heap lower half + min-heap upper half; balance invariant" },
+        { "platform": "Codeforces", "id": "1354C", "title": "Not Playing", "difficulty": "1700", "url": "https://codeforces.com/problemset/problem/1354/C", "note": "Priority queue + greedy scheduling" }
+      ]
+    },
+    {
+      "day": 12, "topic": "Linked List — Fundamentals & Reversal",
+      "questions": [
+        { "platform": "LeetCode", "id": 206, "title": "Reverse Linked List", "difficulty": "Easy", "url": "https://leetcode.com/problems/reverse-linked-list/", "companies": ["Amazon", "Microsoft", "Adobe", "Apple"], "note": "Must know both iterative (3 pointers) and recursive versions" },
+        { "platform": "LeetCode", "id": 25, "title": "Reverse Nodes in K-Group", "difficulty": "Hard", "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/", "companies": ["Amazon", "Google", "Microsoft"], "note": "Count K nodes, reverse in-place, recurse on rest" },
+        { "platform": "Codeforces", "id": "217A", "title": "Ice Skating", "difficulty": "1300", "url": "https://codeforces.com/problemset/problem/217/A", "note": "Union-Find / BFS as pointer-following warmup" }
+      ]
+    },
+    {
+      "day": 13, "topic": "Linked List — Cycle, Merge & Advanced",
+      "questions": [
+        { "platform": "LeetCode", "id": 142, "title": "Linked List Cycle II (Find Entry Point)", "difficulty": "Medium", "url": "https://leetcode.com/problems/linked-list-cycle-ii/", "companies": ["Amazon", "Microsoft", "Adobe"], "note": "Floyd's: after meet, reset one to head, move both 1-step to find entry" },
+        { "platform": "LeetCode", "id": 138, "title": "Copy List with Random Pointer", "difficulty": "Medium", "url": "https://leetcode.com/problems/copy-list-with-random-pointer/", "companies": ["Amazon", "Microsoft", "Google", "Facebook"], "note": "Interleave clone nodes → set random → separate lists" },
+        { "platform": "Codeforces", "id": "580C", "title": "Kefa and Park", "difficulty": "1400", "url": "https://codeforces.com/problemset/problem/580/C", "note": "Tree traversal — DFS tracking visited (like cycle detection)" }
+      ]
+    },
+    {
+      "day": 14, "topic": "Sort Linked List + LRU Cache",
+      "questions": [
+        { "platform": "LeetCode", "id": 148, "title": "Sort List", "difficulty": "Medium", "url": "https://leetcode.com/problems/sort-list/", "companies": ["Facebook", "Google", "Amazon"], "note": "Merge sort on LL: find mid (slow/fast), split, sort halves, merge" },
+        { "platform": "LeetCode", "id": 146, "title": "LRU Cache", "difficulty": "Medium", "url": "https://leetcode.com/problems/lru-cache/", "companies": ["Amazon", "Google", "Microsoft", "Facebook"], "note": "HashMap + Doubly LL; most recently used at head, LRU at tail" },
+        { "platform": "Codeforces", "id": "609F", "title": "Frogs and Mosquitoes", "difficulty": "2100", "url": "https://codeforces.com/problemset/problem/609/F", "note": "Advanced: priority queue + BIT (challenge problem)" }
+      ]
+    },
+    {
+      "day": 15, "topic": "Binary Trees — All Traversals",
+      "questions": [
+        { "platform": "LeetCode", "id": 102, "title": "Binary Tree Level Order Traversal", "difficulty": "Medium", "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/", "companies": ["Amazon", "Microsoft", "Google", "Bloomberg"], "note": "BFS with queue; use queue.size() at start of each level" },
+        { "platform": "LeetCode", "id": 103, "title": "Binary Tree Zigzag Level Order", "difficulty": "Medium", "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/", "companies": ["Amazon", "Microsoft", "Google"], "note": "Level order + direction flag; deque for O(1) insert both ends" },
+        { "platform": "Codeforces", "id": "115A", "title": "Party", "difficulty": "1200", "url": "https://codeforces.com/problemset/problem/115/A", "note": "Tree traversal / parent tracking warmup" }
+      ]
+    },
+    {
+      "day": 16, "topic": "Binary Trees — Height, Diameter, LCA",
+      "questions": [
+        { "platform": "LeetCode", "id": 543, "title": "Diameter of Binary Tree", "difficulty": "Easy", "url": "https://leetcode.com/problems/diameter-of-binary-tree/", "companies": ["Facebook", "Google", "Amazon"], "note": "Single DFS; update max at each node — do NOT recalculate height (O(N²))" },
+        { "platform": "LeetCode", "id": 124, "title": "Binary Tree Maximum Path Sum", "difficulty": "Hard", "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/", "companies": ["Amazon", "Google", "Facebook"], "note": "At each node: max gain = max(0, left) + max(0, right); update global max" },
+        { "platform": "Codeforces", "id": "1076E", "title": "Tree Problem", "difficulty": "1600", "url": "https://codeforces.com/problemset/problem/1076/E", "note": "Tree DP — diameter-style calculation" }
+      ]
+    },
+    {
+      "day": 17, "topic": "Binary Trees — Views & Boundary",
+      "questions": [
+        { "platform": "LeetCode", "id": 199, "title": "Binary Tree Right Side View", "difficulty": "Medium", "url": "https://leetcode.com/problems/binary-tree-right-side-view/", "companies": ["Facebook", "Amazon", "ByteDance"], "note": "BFS: last node per level; or DFS with level tracking" },
+        { "platform": "LeetCode", "id": 987, "title": "Vertical Order Traversal of Binary Tree", "difficulty": "Hard", "url": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/", "companies": ["Facebook", "Amazon"], "note": "BFS tracking (col, row); sort by col → row → val" },
+        { "platform": "Codeforces", "id": "652D", "title": "Nested Segments", "difficulty": "1900", "url": "https://codeforces.com/problemset/problem/652/D", "note": "Segment tree / BIT — advanced tree problem" }
+      ]
+    },
+    {
+      "day": 18, "topic": "BST — Search, Insert, Delete, Validate",
+      "questions": [
+        { "platform": "LeetCode", "id": 98, "title": "Validate Binary Search Tree", "difficulty": "Medium", "url": "https://leetcode.com/problems/validate-binary-search-tree/", "companies": ["Amazon", "Bloomberg", "Microsoft"], "note": "Pass min/max bounds down; inorder traversal must be strictly increasing" },
+        { "platform": "LeetCode", "id": 230, "title": "Kth Smallest Element in BST", "difficulty": "Medium", "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/", "companies": ["Amazon", "Google", "Facebook"], "note": "Inorder traversal gives sorted order; count k-th" },
+        { "platform": "Codeforces", "id": "1017D", "title": "The Number of Pairs of Paths", "difficulty": "1700", "url": "https://codeforces.com/problemset/problem/1017/D", "note": "BST-style tree traversal problem" }
+      ]
+    },
+    {
+      "day": 19, "topic": "BST — LCA, Merge, Construct from sorted",
+      "questions": [
+        { "platform": "LeetCode", "id": 235, "title": "Lowest Common Ancestor of BST", "difficulty": "Medium", "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/", "companies": ["Amazon", "Facebook", "Microsoft"], "note": "Use BST property: if both < root go left, if both > root go right" },
+        { "platform": "LeetCode", "id": 105, "title": "Construct BT from Preorder & Inorder", "difficulty": "Medium", "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/", "companies": ["Amazon", "Microsoft", "Google"], "note": "Root = preorder[0]; find in inorder to split left/right subtree" },
+        { "platform": "Codeforces", "id": "1003D", "title": "Coins and Queries", "difficulty": "1500", "url": "https://codeforces.com/problemset/problem/1003/D", "note": "Greedy divide — like BST partition logic" }
+      ]
+    },
+    {
+      "day": 20, "topic": "Binary Trees — Week 3 Harder Problems",
+      "questions": [
+        { "platform": "LeetCode", "id": 114, "title": "Flatten Binary Tree to Linked List", "difficulty": "Medium", "url": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/", "companies": ["Microsoft", "Amazon"], "note": "Morris traversal or right-threading approach; O(1) space" },
+        { "platform": "LeetCode", "id": 437, "title": "Path Sum III", "difficulty": "Medium", "url": "https://leetcode.com/problems/path-sum-iii/", "companies": ["Facebook", "Amazon", "Google"], "note": "Prefix sum on tree path — same as subarray sum equals K" },
+        { "platform": "Codeforces", "id": "839C", "title": "Journey", "difficulty": "1600", "url": "https://codeforces.com/problemset/problem/839/C", "note": "DFS on tree with constraints — good path problem" }
+      ]
+    },
+    {
+      "day": 21, "topic": "Trees — Full Revision Day + Mixed",
+      "questions": [
+        { "platform": "LeetCode", "id": 572, "title": "Subtree of Another Tree", "difficulty": "Easy", "url": "https://leetcode.com/problems/subtree-of-another-tree/", "companies": ["Amazon", "Facebook"], "note": "isSame() helper + check every node; O(M*N) brute; O(N) with hashing" },
+        { "platform": "LeetCode", "id": 236, "title": "Lowest Common Ancestor of Binary Tree", "difficulty": "Medium", "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/", "companies": ["Amazon", "Microsoft", "Google", "Facebook"], "note": "If root==p or q return root; LCA is where left and right both non-null" },
+        { "platform": "Codeforces", "id": "600D", "title": "Area of Two Circles Intersection", "difficulty": "2300", "url": "https://codeforces.com/problemset/problem/600/D", "note": "Revision challenge: geometry-heavy (optional, swap for any tree CF problem)" }
+      ]
+    },
+    {
+      "day": 22, "topic": "Graphs — BFS & DFS",
+      "questions": [
+        { "platform": "LeetCode", "id": 200, "title": "Number of Islands", "difficulty": "Medium", "url": "https://leetcode.com/problems/number-of-islands/", "companies": ["Amazon", "Google", "Facebook", "Microsoft"], "note": "DFS/BFS flood fill; mark visited by changing '1' to '0'" },
+        { "platform": "LeetCode", "id": 695, "title": "Max Area of Island", "difficulty": "Medium", "url": "https://leetcode.com/problems/max-area-of-island/", "companies": ["Amazon", "Google", "Facebook"], "note": "DFS returning area count; same flood-fill pattern" },
+        { "platform": "Codeforces", "id": "580C", "title": "Kefa and Park", "difficulty": "1400", "url": "https://codeforces.com/problemset/problem/580/C", "note": "BFS/DFS on tree — count paths with ≤ k monkeys" }
+      ]
+    },
+    {
+      "day": 23, "topic": "Graphs — Cycle Detection & Topological Sort",
+      "questions": [
+        { "platform": "LeetCode", "id": 207, "title": "Course Schedule", "difficulty": "Medium", "url": "https://leetcode.com/problems/course-schedule/", "companies": ["Amazon", "Google", "Facebook", "Microsoft"], "note": "Cycle detection in directed graph — DFS coloring or Kahn's BFS indegree" },
+        { "platform": "LeetCode", "id": 210, "title": "Course Schedule II", "difficulty": "Medium", "url": "https://leetcode.com/problems/course-schedule-ii/", "companies": ["Amazon", "Google"], "note": "Topological sort — return actual ordering; Kahn's BFS preferred" },
+        { "platform": "Codeforces", "id": "510C", "title": "Fox and Names", "difficulty": "1300", "url": "https://codeforces.com/problemset/problem/510/C", "note": "Topological sort on letters — direct application" }
+      ]
+    },
+    {
+      "day": 24, "topic": "Graphs — Shortest Path (Dijkstra/Bellman-Ford)",
+      "questions": [
+        { "platform": "LeetCode", "id": 743, "title": "Network Delay Time", "difficulty": "Medium", "url": "https://leetcode.com/problems/network-delay-time/", "companies": ["Amazon", "Google", "Facebook"], "note": "Dijkstra from source with min-heap priority queue" },
+        { "platform": "LeetCode", "id": 787, "title": "Cheapest Flights Within K Stops", "difficulty": "Medium", "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/", "companies": ["Amazon", "Google"], "note": "Modified Bellman-Ford with K-step constraint; copy array each iteration" },
+        { "platform": "Codeforces", "id": "20C", "title": "Dijkstra?", "difficulty": "1500", "url": "https://codeforces.com/problemset/problem/20/C", "note": "Classic Dijkstra with path reconstruction" }
+      ]
+    },
+    {
+      "day": 25, "topic": "Graphs — Union Find",
+      "questions": [
+        { "platform": "LeetCode", "id": 547, "title": "Number of Provinces", "difficulty": "Medium", "url": "https://leetcode.com/problems/number-of-provinces/", "companies": ["Amazon", "Bloomberg", "Google"], "note": "Union-Find or DFS; count connected components in adjacency matrix" },
+        { "platform": "LeetCode", "id": 684, "title": "Redundant Connection", "difficulty": "Medium", "url": "https://leetcode.com/problems/redundant-connection/", "companies": ["Amazon", "Google"], "note": "Union-Find: first edge where both nodes already connected = cycle edge" },
+        { "platform": "Codeforces", "id": "566D", "title": "Restructuring Company", "difficulty": "1600", "url": "https://codeforces.com/problemset/problem/566/D", "note": "Union-Find with array chaining — good practical application" }
+      ]
+    },
+    {
+      "day": 26, "topic": "Graphs — Multi-source BFS on Grids",
+      "questions": [
+        { "platform": "LeetCode", "id": 994, "title": "Rotting Oranges", "difficulty": "Medium", "url": "https://leetcode.com/problems/rotting-oranges/", "companies": ["Amazon", "Google", "Microsoft"], "note": "Multi-source BFS: enqueue all rotten oranges initially; spread by level" },
+        { "platform": "LeetCode", "id": 1162, "title": "As Far from Land as Possible", "difficulty": "Medium", "url": "https://leetcode.com/problems/as-far-from-land-as-possible/", "companies": ["Google", "Amazon"], "note": "Multi-source BFS from all land cells; find max distance to water" },
+        { "platform": "Codeforces", "id": "1063B", "title": "Labyrinth", "difficulty": "1900", "url": "https://codeforces.com/problemset/problem/1063/B", "note": "0-1 BFS on grid with directional move constraints" }
+      ]
+    },
+    {
+      "day": 27, "topic": "Graphs — Minimum Spanning Tree",
+      "questions": [
+        { "platform": "LeetCode", "id": 1584, "title": "Min Cost to Connect All Points", "difficulty": "Medium", "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/", "companies": ["Amazon", "Google"], "note": "Prim's or Kruskal's MST; Manhattan distance as edge weight" },
+        { "platform": "LeetCode", "id": 778, "title": "Swim in Rising Water", "difficulty": "Hard", "url": "https://leetcode.com/problems/swim-in-rising-water/", "companies": ["Google"], "note": "MinMax path — Dijkstra variant or binary search + BFS" },
+        { "platform": "Codeforces", "id": "1468J", "title": "Road Reform", "difficulty": "1700", "url": "https://codeforces.com/problemset/problem/1468/J", "note": "MST with edge weight modification — good CF MST problem" }
+      ]
+    },
+    {
+      "day": 28, "topic": "Graphs — Revision Hard Problems",
+      "questions": [
+        { "platform": "LeetCode", "id": 329, "title": "Longest Increasing Path in a Matrix", "difficulty": "Hard", "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/", "companies": ["Google", "Amazon", "Facebook"], "note": "DFS + memoization on grid; topological sort on DAG view" },
+        { "platform": "LeetCode", "id": 399, "title": "Evaluate Division", "difficulty": "Medium", "url": "https://leetcode.com/problems/evaluate-division/", "companies": ["Google", "Amazon", "Facebook"], "note": "Build ratio graph; BFS/DFS to multiply along path" },
+        { "platform": "Codeforces", "id": "277C", "title": "Game on Tree", "difficulty": "1700", "url": "https://codeforces.com/problemset/problem/277/C", "note": "Graph DP — expected value on tree" }
+      ]
+    },
+    {
+      "day": 29, "topic": "Dynamic Programming — 1D DP Fundamentals",
+      "questions": [
+        { "platform": "LeetCode", "id": 70, "title": "Climbing Stairs", "difficulty": "Easy", "url": "https://leetcode.com/problems/climbing-stairs/", "companies": ["Amazon", "Adobe", "Microsoft", "Apple"], "note": "Fibonacci DP; base cases dp[1]=1, dp[2]=2" },
+        { "platform": "LeetCode", "id": 198, "title": "House Robber", "difficulty": "Medium", "url": "https://leetcode.com/problems/house-robber/", "companies": ["Amazon", "Google", "Microsoft"], "note": "dp[i] = max(dp[i-1], dp[i-2] + nums[i]); classic 1D DP" },
+        { "platform": "Codeforces", "id": "189A", "title": "Cut Ribbon", "difficulty": "1300", "url": "https://codeforces.com/problemset/problem/189/A", "note": "1D DP — max pieces; similar to coin change problem" }
+      ]
+    },
+    {
+      "day": 30, "topic": "Dynamic Programming — 2D DP on Grids",
+      "questions": [
+        { "platform": "LeetCode", "id": 62, "title": "Unique Paths", "difficulty": "Medium", "url": "https://leetcode.com/problems/unique-paths/", "companies": ["Amazon", "Google", "Microsoft"], "note": "dp[i][j] = dp[i-1][j] + dp[i][j-1]; also solve with combinatorics C(m+n-2, m-1)" },
+        { "platform": "LeetCode", "id": 64, "title": "Minimum Path Sum", "difficulty": "Medium", "url": "https://leetcode.com/problems/minimum-path-sum/", "companies": ["Amazon", "Google", "Microsoft"], "note": "Grid DP; dp[i][j] = grid[i][j] + min(dp[i-1][j], dp[i][j-1])" },
+        { "platform": "Codeforces", "id": "698B", "title": "Limak and Coins", "difficulty": "1400", "url": "https://codeforces.com/problemset/problem/698/B", "note": "2D DP state selection — good warmup" }
+      ]
+    },
+    {
+      "day": 31, "topic": "Dynamic Programming — Knapsack and Subset Sum",
+      "questions": [
+        { "platform": "LeetCode", "id": 416, "title": "Partition Equal Subset Sum", "difficulty": "Medium", "url": "https://leetcode.com/problems/partition-equal-subset-sum/", "companies": ["Amazon", "Facebook", "Apple"], "note": "0/1 Knapsack boolean DP; dp[j] |= dp[j-num]; iterate j reverse" },
+        { "platform": "LeetCode", "id": 322, "title": "Coin Change", "difficulty": "Medium", "url": "https://leetcode.com/problems/coin-change/", "companies": ["Amazon", "Google", "Microsoft", "Goldman Sachs"], "note": "Unbounded knapsack: dp[i] = min(dp[i], dp[i-coin]+1)" },
+        { "platform": "Codeforces", "id": "837D", "title": "Round Subset", "difficulty": "2000", "url": "https://codeforces.com/problemset/problem/837/D", "note": "Knapsack on factors of 2 and 5 — advanced variant" }
+      ]
+    },
+    {
+      "day": 32, "topic": "Dynamic Programming — LCS and LIS",
+      "questions": [
+        { "platform": "LeetCode", "id": 1143, "title": "Longest Common Subsequence", "difficulty": "Medium", "url": "https://leetcode.com/problems/longest-common-subsequence/", "companies": ["Amazon", "Google", "Microsoft", "Bloomberg"], "note": "dp[i][j]: if match dp[i-1][j-1]+1 else max(left, up)" },
+        { "platform": "LeetCode", "id": 300, "title": "Longest Increasing Subsequence", "difficulty": "Medium", "url": "https://leetcode.com/problems/longest-increasing-subsequence/", "companies": ["Amazon", "Microsoft", "Google"], "note": "O(N^2) DP or O(N logN) patience sorting with binary search" },
+        { "platform": "Codeforces", "id": "340E", "title": "Iahub and Permutations", "difficulty": "1700", "url": "https://codeforces.com/problemset/problem/340/E", "note": "Counting DP + inclusion-exclusion — LCS/LIS style" }
+      ]
+    },
+    {
+      "day": 33, "topic": "Dynamic Programming — Edit Distance and Palindromes",
+      "questions": [
+        { "platform": "LeetCode", "id": 72, "title": "Edit Distance", "difficulty": "Hard", "url": "https://leetcode.com/problems/edit-distance/", "companies": ["Amazon", "Google", "Microsoft", "Uber"], "note": "Classic string DP; 3 ops: insert, delete, replace; dp[i][j] from 3 cells" },
+        { "platform": "LeetCode", "id": 647, "title": "Palindromic Substrings", "difficulty": "Medium", "url": "https://leetcode.com/problems/palindromic-substrings/", "companies": ["Facebook", "Amazon", "Google"], "note": "Expand from center O(N^2); count palindromes at each center" },
+        { "platform": "Codeforces", "id": "7D", "title": "Palindrome Degree", "difficulty": "1900", "url": "https://codeforces.com/problemset/problem/7/D", "note": "Palindrome DP + KMP / Z-function" }
+      ]
+    },
+    {
+      "day": 34, "topic": "Greedy Algorithms",
+      "questions": [
+        { "platform": "LeetCode", "id": 55, "title": "Jump Game", "difficulty": "Medium", "url": "https://leetcode.com/problems/jump-game/", "companies": ["Amazon", "Microsoft", "Google"], "note": "Track maxReach greedily; if i > maxReach then stuck" },
+        { "platform": "LeetCode", "id": 435, "title": "Non-overlapping Intervals", "difficulty": "Medium", "url": "https://leetcode.com/problems/non-overlapping-intervals/", "companies": ["Google", "Facebook"], "note": "Activity selection: sort by end time, keep earliest ending" },
+        { "platform": "Codeforces", "id": "1367D", "title": "Task On The Line", "difficulty": "1500", "url": "https://codeforces.com/problemset/problem/1367/D", "note": "Greedy optimal interval placement" }
+      ]
+    },
+    {
+      "day": 35, "topic": "Tries and String Matching",
+      "questions": [
+        { "platform": "LeetCode", "id": 208, "title": "Implement Trie (Prefix Tree)", "difficulty": "Medium", "url": "https://leetcode.com/problems/implement-trie-prefix-tree/", "companies": ["Google", "Amazon", "Facebook", "Microsoft"], "note": "TrieNode with 26-children array; insert, search, startsWith in O(L)" },
+        { "platform": "LeetCode", "id": 212, "title": "Word Search II", "difficulty": "Hard", "url": "https://leetcode.com/problems/word-search-ii/", "companies": ["Amazon", "Google", "Microsoft"], "note": "Trie + DFS backtracking on board; prune via trie" },
+        { "platform": "Codeforces", "id": "271D", "title": "Good Substrings", "difficulty": "1700", "url": "https://codeforces.com/problemset/problem/271/D", "note": "Trie on all substrings — counting distinct good substrings" }
+      ]
+    },
+    {
+      "day": 36, "topic": "Backtracking — Subsets and Permutations",
+      "questions": [
+        { "platform": "LeetCode", "id": 78, "title": "Subsets", "difficulty": "Medium", "url": "https://leetcode.com/problems/subsets/", "companies": ["Amazon", "Facebook", "Microsoft"], "note": "Backtrack: include or exclude each element; also bitmask 0..2^N" },
+        { "platform": "LeetCode", "id": 46, "title": "Permutations", "difficulty": "Medium", "url": "https://leetcode.com/problems/permutations/", "companies": ["Amazon", "Microsoft", "Google"], "note": "Swap-based or visited-array backtracking; all N! permutations" },
+        { "platform": "Codeforces", "id": "550B", "title": "Preparing Olympiad", "difficulty": "1300", "url": "https://codeforces.com/problemset/problem/550/B", "note": "Subset enumeration brute force — backtracking warmup" }
+      ]
+    },
+    {
+      "day": 37, "topic": "Backtracking — N-Queens and Word Search",
+      "questions": [
+        { "platform": "LeetCode", "id": 51, "title": "N-Queens", "difficulty": "Hard", "url": "https://leetcode.com/problems/n-queens/", "companies": ["Amazon", "Microsoft", "Google"], "note": "Row-by-row placement; track col/diag/anti-diag sets for O(1) conflict check" },
+        { "platform": "LeetCode", "id": 79, "title": "Word Search", "difficulty": "Medium", "url": "https://leetcode.com/problems/word-search/", "companies": ["Amazon", "Microsoft", "Google", "Facebook"], "note": "DFS backtrack on grid; mark visited in-place (XOR trick), restore after" },
+        { "platform": "Codeforces", "id": "1344C", "title": "Quantifier Question", "difficulty": "1700", "url": "https://codeforces.com/problemset/problem/1344/C", "note": "Constraint satisfaction / backtracking logic" }
+      ]
+    },
+    {
+      "day": 38, "topic": "Advanced DP — Interval DP and DP on Trees",
+      "questions": [
+        { "platform": "LeetCode", "id": 312, "title": "Burst Balloons", "difficulty": "Hard", "url": "https://leetcode.com/problems/burst-balloons/", "companies": ["Google", "Amazon"], "note": "Interval DP; think reverse — which balloon burst last in [l,r]" },
+        { "platform": "LeetCode", "id": 1039, "title": "Minimum Score Triangulation of Polygon", "difficulty": "Medium", "url": "https://leetcode.com/problems/minimum-score-triangulation-of-polygon/", "companies": ["Google"], "note": "Interval DP — fix middle vertex, split polygon" },
+        { "platform": "Codeforces", "id": "1025D", "title": "Recovering BST", "difficulty": "2300", "url": "https://codeforces.com/problemset/problem/1025/D", "note": "Interval DP on BST construction — hard challenge problem" }
+      ]
+    },
+    {
+      "day": 39, "topic": "Company Focus — Amazon Top Questions",
+      "questions": [
+        { "platform": "LeetCode", "id": 121, "title": "Best Time to Buy and Sell Stock", "difficulty": "Easy", "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/", "companies": ["Amazon", "Goldman Sachs", "Morgan Stanley"], "note": "Track minPrice so far; profit = price - minPrice; single pass O(N)" },
+        { "platform": "LeetCode", "id": 380, "title": "Insert Delete GetRandom O(1)", "difficulty": "Medium", "url": "https://leetcode.com/problems/insert-delete-getrandom-o1/", "companies": ["Amazon", "Facebook", "Google"], "note": "HashMap + resizable array; swap-with-last on delete for O(1)" },
+        { "platform": "Codeforces", "id": "1399C", "title": "Boats Competition", "difficulty": "1400", "url": "https://codeforces.com/problemset/problem/1399/C", "note": "Sort + two pointers — Amazon-contest style greedy" }
+      ]
+    },
+    {
+      "day": 40, "topic": "Company Focus — Google and Meta Top Questions",
+      "questions": [
+        { "platform": "LeetCode", "id": 763, "title": "Partition Labels", "difficulty": "Medium", "url": "https://leetcode.com/problems/partition-labels/", "companies": ["Google", "Amazon"], "note": "Greedy: last occurrence map; extend partition end on each char" },
+        { "platform": "LeetCode", "id": 1048, "title": "Longest String Chain", "difficulty": "Medium", "url": "https://leetcode.com/problems/longest-string-chain/", "companies": ["Google", "Facebook", "Amazon"], "note": "Sort by length; DP on word predecessors — remove one char each step" },
+        { "platform": "Codeforces", "id": "1144C", "title": "Two Rabbits", "difficulty": "1000", "url": "https://codeforces.com/problemset/problem/1144/C", "note": "Math warmup — build speed for timed Google rounds" }
+      ]
+    },
+    {
+      "day": 41, "topic": "Company Focus — Microsoft, TCS, Infosys",
+      "questions": [
+        { "platform": "LeetCode", "id": 48, "title": "Rotate Image", "difficulty": "Medium", "url": "https://leetcode.com/problems/rotate-image/", "companies": ["Microsoft", "Amazon", "Adobe"], "note": "Transpose matrix then reverse each row — in-place O(1) space" },
+        { "platform": "LeetCode", "id": 394, "title": "Decode String", "difficulty": "Medium", "url": "https://leetcode.com/problems/decode-string/", "companies": ["Google", "Amazon", "Microsoft"], "note": "Stack: push (count, currentStr); on ] pop and repeat string k times" },
+        { "platform": "Codeforces", "id": "1030A", "title": "In Search of an Easy Problem", "difficulty": "800", "url": "https://codeforces.com/problemset/problem/1030/A", "note": "Trivial warm-up — great for TCS NQT speed training" }
+      ]
+    },
+    {
+      "day": 42, "topic": "Mock Day 1 — Mixed Company Questions",
+      "questions": [
+        { "platform": "LeetCode", "id": 238, "title": "Product of Array Except Self", "difficulty": "Medium", "url": "https://leetcode.com/problems/product-of-array-except-self/", "companies": ["Amazon", "Facebook", "Google", "Microsoft"], "note": "Left prefix x right suffix products; no division, O(1) extra space" },
+        { "platform": "LeetCode", "id": 91, "title": "Decode Ways", "difficulty": "Medium", "url": "https://leetcode.com/problems/decode-ways/", "companies": ["Amazon", "Facebook", "Microsoft"], "note": "DP: dp[i] from 1-digit (dp[i-1]) and 2-digit (dp[i-2]) valid decode" },
+        { "platform": "Codeforces", "id": "1352C", "title": "K-th Not Divisible by n", "difficulty": "1000", "url": "https://codeforces.com/problemset/problem/1352/C", "note": "Math formula — fast solve for mock speed training" }
+      ]
+    },
+    {
+      "day": 43, "topic": "Mock Day 2 — Hard Data Structure Problems",
+      "questions": [
+        { "platform": "LeetCode", "id": 460, "title": "LFU Cache", "difficulty": "Hard", "url": "https://leetcode.com/problems/lfu-cache/", "companies": ["Amazon", "Google", "Microsoft"], "note": "LFU: HashMap for key-node + HashMap freq-to-DLL; O(1) all operations" },
+        { "platform": "LeetCode", "id": 239, "title": "Sliding Window Maximum", "difficulty": "Hard", "url": "https://leetcode.com/problems/sliding-window-maximum/", "companies": ["Amazon", "Google", "Microsoft"], "note": "Monotonic deque; front = current max; pop stale and smaller elements" },
+        { "platform": "Codeforces", "id": "372B", "title": "Counting Rectangles is Fun", "difficulty": "1800", "url": "https://codeforces.com/problemset/problem/372/B", "note": "2D prefix sum counting — hard mock-style problem" }
+      ]
+    },
+    {
+      "day": 44, "topic": "Mock Day 3 — Scheduling and Job DP",
+      "questions": [
+        { "platform": "LeetCode", "id": 621, "title": "Task Scheduler", "difficulty": "Medium", "url": "https://leetcode.com/problems/task-scheduler/", "companies": ["Amazon", "Facebook", "Google"], "note": "Formula: idle = (maxFreq-1)*(n+1) + count_of_max_freq_tasks" },
+        { "platform": "LeetCode", "id": 1235, "title": "Maximum Profit in Job Scheduling", "difficulty": "Hard", "url": "https://leetcode.com/problems/maximum-profit-in-job-scheduling/", "companies": ["Amazon", "Google", "DoorDash"], "note": "Sort by end time + DP + binary search for last non-overlapping job" },
+        { "platform": "Codeforces", "id": "1051D", "title": "Bicolorings", "difficulty": "1600", "url": "https://codeforces.com/problemset/problem/1051/D", "note": "DP on grid paths — contest-style scheduling variant" }
+      ]
+    },
+    {
+      "day": 45, "topic": "Final Mock — Full Placement Simulation",
+      "questions": [
+        { "platform": "LeetCode", "id": 297, "title": "Serialize and Deserialize Binary Tree", "difficulty": "Hard", "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/", "companies": ["Google", "Facebook", "Amazon", "Microsoft"], "note": "BFS serialization with null markers — top design question in placements" },
+        { "platform": "LeetCode", "id": 42, "title": "Trapping Rain Water (Revisit)", "difficulty": "Hard", "url": "https://leetcode.com/problems/trapping-rain-water/", "companies": ["Amazon", "Google", "Microsoft", "Facebook"], "note": "FINAL: most-asked Hard in top company drives — solve in under 15 min" },
+        { "platform": "Codeforces", "id": "1536B", "title": "Fishy Numbers", "difficulty": "1200", "url": "https://codeforces.com/problemset/problem/1536/B", "note": "End Day 45 with a fast CF solve — build contest stamina" }
+      ]
+    }
+  ]
+}

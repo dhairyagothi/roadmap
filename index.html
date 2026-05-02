@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>45-Day Placement Roadmap - Day Wise</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="hero__content">
+        <div class="hero__badge">Campus Placement Prep</div>
+        <h1>45-Day Placement Roadmap (Day Wise)</h1>
+        <p class="hero__sub">
+          Day-by-day plan with DSA, core CS, aptitude, and interview readiness.
+        </p>
+        <div class="hero__meta">
+          <span class="meta__pill">Day-wise details</span>
+          <span class="meta__pill">DSA + Core + Aptitude + Mocks + HR + AI/ML</span>
+          <span class="meta__pill">Interview-first focus</span>
+        </div>
+      </div>
+      <div class="hero__stats" aria-label="Overall progress">
+        <div class="stat">
+          <div class="stat__value" id="statDone">0</div>
+          <div class="stat__label">done</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value" id="statTotal">0</div>
+          <div class="stat__label">total</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value" id="statPct">0%</div>
+          <div class="stat__label">progress</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value">45</div>
+          <div class="stat__label">days</div>
+        </div>
+      </div>
+    </header>
+
+    <section class="overview">
+      <div class="overview__bar">
+        <span>Overall progress</span>
+        <div class="bar">
+          <div class="bar__fill" id="overallBar" style="width:0%"></div>
+        </div>
+        <span class="overview__pct" id="overallPct">0%</span>
+      </div>
+      <div class="overview__note">Expand a day to see full details from the roadmap.</div>
+    </section>
+
+    <section class="weeks">
+      <div class="weeks__tabs" id="weekTabs" role="tablist"></div>
+      <div class="weeks__content" id="weekSections"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__note">
+        Tip: Mark each day done after finishing all items.
+      </div>
+    </footer>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>

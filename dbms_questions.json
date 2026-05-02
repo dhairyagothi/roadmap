@@ -1,0 +1,38 @@
+{
+  "meta": { "sources": ["Top Interview Questions", "SQL 50", "Company-Tagged"] },
+  "categories": [
+    {
+      "id": "sql_basics",
+      "icon": "📝",
+      "title": "SQL Basics & Queries",
+      "questions": [
+        { "title": "Find Second Highest Salary", "platform": "LC", "url": "https://leetcode.com/problems/second-highest-salary/", "rating": "Medium", "level": "Beginner", "topic": "SQL", "companies": ["Amazon", "Microsoft"], "sheet": "SQL 50" },
+        { "title": "Combine Two Tables", "platform": "LC", "url": "https://leetcode.com/problems/combine-two-tables/", "rating": "Easy", "level": "Beginner", "topic": "SQL Joins", "companies": ["Apple", "Amazon"], "sheet": "SQL 50" },
+        { "title": "Employees Earning More Than Their Managers", "platform": "LC", "url": "https://leetcode.com/problems/employees-earning-more-than-their-managers/", "rating": "Easy", "level": "Beginner", "topic": "SQL Joins", "companies": ["Amazon", "Google"], "sheet": "SQL 50" },
+        { "title": "Duplicate Emails", "platform": "LC", "url": "https://leetcode.com/problems/duplicate-emails/", "rating": "Easy", "level": "Beginner", "topic": "SQL Group By", "companies": ["Amazon", "Uber"], "sheet": "SQL 50" }
+      ]
+    },
+    {
+      "id": "dbms_theory",
+      "icon": "📚",
+      "title": "Core DBMS Concepts",
+      "questions": [
+        { "title": "What is ACID properties?", "platform": "Theory", "url": "#", "rating": "Theory", "level": "Intermediate", "topic": "Transactions", "companies": ["All"], "sheet": "Top Interview" },
+        { "title": "Explain Normalization (1NF to BCNF)", "platform": "Theory", "url": "#", "rating": "Theory", "level": "Intermediate", "topic": "Database Design", "companies": ["All"], "sheet": "Top Interview" },
+        { "title": "What are the different types of Joins?", "platform": "Theory", "url": "#", "rating": "Theory", "level": "Beginner", "topic": "SQL", "companies": ["All"], "sheet": "Top Interview" },
+        { "title": "Explain Indexing and its types (B-Tree, Hash)", "platform": "Theory", "url": "#", "rating": "Theory", "level": "Advanced", "topic": "Performance", "companies": ["Amazon", "Google"], "sheet": "Top Interview" }
+      ]
+    },
+    {
+      "id": "advanced_sql",
+      "icon": "🔥",
+      "title": "Advanced SQL",
+      "questions": [
+        { "title": "Nth Highest Salary", "platform": "LC", "url": "https://leetcode.com/problems/nth-highest-salary/", "rating": "Medium", "level": "Intermediate", "topic": "SQL Window Functions", "companies": ["Amazon", "Google"], "sheet": "SQL 50" },
+        { "title": "Department Top Three Salaries", "platform": "LC", "url": "https://leetcode.com/problems/department-top-three-salaries/", "rating": "Hard", "level": "Advanced", "topic": "SQL Window Functions", "companies": ["Amazon", "Microsoft"], "sheet": "SQL 50" },
+        { "title": "Rank Scores", "platform": "LC", "url": "https://leetcode.com/problems/rank-scores/", "rating": "Medium", "level": "Intermediate", "topic": "SQL Window Functions", "companies": ["Amazon"], "sheet": "SQL 50" },
+        { "title": "Consecutive Numbers", "platform": "LC", "url": "https://leetcode.com/problems/consecutive-numbers/", "rating": "Medium", "level": "Intermediate", "topic": "SQL", "companies": ["Amazon"], "sheet": "SQL 50" }
+      ]
+    }
+  ]
+}

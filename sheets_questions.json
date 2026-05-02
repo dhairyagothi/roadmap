@@ -1,0 +1,125 @@
+{
+  "meta": { "sources": ["Striver's A2Z","NeetCode 150","Love Babbar 450","CF Ladder","Company-Tagged LC"] },
+  "categories": [
+    { "id":"arrays","icon":"📋","title":"Arrays & Sorting","questions":[
+      {"title":"Strange Beauty","platform":"CF","url":"https://codeforces.com/problemset/problem/1475/C","rating":"1400","level":"Intermediate","topic":"Sorting","companies":[],"sheet":"CF Ladder"},
+      {"title":"Ternary String","platform":"CF","url":"https://codeforces.com/problemset/problem/1360/B","rating":"1000","level":"Beginner","topic":"Arrays","companies":[],"sheet":"CF Ladder"},
+      {"title":"Kuriyama Mirai's Stones","platform":"CF","url":"https://codeforces.com/problemset/problem/433/B","rating":"1300","level":"Beginner","topic":"Prefix Sum","companies":[],"sheet":"CF Ladder"},
+      {"title":"Square Difference","platform":"CF","url":"https://codeforces.com/problemset/problem/1033/B","rating":"800","level":"Beginner","topic":"Math/Array","companies":[],"sheet":"CF Ladder"},
+      {"title":"Same Parity Summands","platform":"CF","url":"https://codeforces.com/problemset/problem/1352/B","rating":"1100","level":"Beginner","topic":"Greedy/Array","companies":[],"sheet":"CF Ladder"},
+      {"title":"Maximum Sum on Even Positions","platform":"CF","url":"https://codeforces.com/problemset/problem/1373/D","rating":"1300","level":"Beginner","topic":"Arrays","companies":[],"sheet":"CF Ladder"},
+      {"title":"Merge Intervals","platform":"LC","url":"https://leetcode.com/problems/merge-intervals/","rating":"Medium","level":"Intermediate","topic":"Sorting","companies":["Amazon","Google","FB"],"sheet":"Striver's A2Z"},
+      {"title":"Product of Array Except Self","platform":"LC","url":"https://leetcode.com/problems/product-of-array-except-self/","rating":"Medium","level":"Intermediate","topic":"Prefix Product","companies":["Amazon","FB","Apple"],"sheet":"NeetCode 150"},
+      {"title":"Majority Element","platform":"LC","url":"https://leetcode.com/problems/majority-element/","rating":"Easy","level":"Beginner","topic":"Arrays","companies":["Amazon"],"sheet":"Love Babbar"},
+      {"title":"Sort Colors","platform":"LC","url":"https://leetcode.com/problems/sort-colors/","rating":"Medium","level":"Intermediate","topic":"Dutch Flag","companies":["Microsoft","Amazon"],"sheet":"Striver's A2Z"}
+    ]},
+    { "id":"strings","icon":"📝","title":"Strings","questions":[
+      {"title":"Registration System","platform":"CF","url":"https://codeforces.com/problemset/problem/4/C","rating":"1300","level":"Beginner","topic":"HashMap/String","companies":[],"sheet":"CF Ladder"},
+      {"title":"Vasya and String","platform":"CF","url":"https://codeforces.com/problemset/problem/676/C","rating":"1400","level":"Intermediate","topic":"Sliding Window","companies":[],"sheet":"CF Ladder"},
+      {"title":"Yet Another Broken Keyboard","platform":"CF","url":"https://codeforces.com/problemset/problem/1272/C","rating":"1100","level":"Beginner","topic":"Strings","companies":[],"sheet":"CF Ladder"},
+      {"title":"Letters Rearranging","platform":"CF","url":"https://codeforces.com/problemset/problem/1093/B","rating":"900","level":"Beginner","topic":"Strings","companies":[],"sheet":"CF Ladder"},
+      {"title":"Even Array","platform":"CF","url":"https://codeforces.com/problemset/problem/1367/B","rating":"800","level":"Beginner","topic":"Strings/Arrays","companies":[],"sheet":"CF Ladder"},
+      {"title":"Sereja and Brackets","platform":"CF","url":"https://codeforces.com/problemset/problem/380/C","rating":"1500","level":"Intermediate","topic":"Stack/String","companies":[],"sheet":"CF Ladder"},
+      {"title":"Longest Substring Without Repeating Characters","platform":"LC","url":"https://leetcode.com/problems/longest-substring-without-repeating-characters/","rating":"Medium","level":"Intermediate","topic":"Sliding Window","companies":["Amazon","FB","Google"],"sheet":"NeetCode 150"},
+      {"title":"Valid Anagram","platform":"LC","url":"https://leetcode.com/problems/valid-anagram/","rating":"Easy","level":"Beginner","topic":"Hashing","companies":["Amazon"],"sheet":"NeetCode 150"},
+      {"title":"Group Anagrams","platform":"LC","url":"https://leetcode.com/problems/group-anagrams/","rating":"Medium","level":"Intermediate","topic":"HashMap","companies":["Amazon","FB"],"sheet":"Striver's A2Z"},
+      {"title":"Valid Palindrome","platform":"LC","url":"https://leetcode.com/problems/valid-palindrome/","rating":"Easy","level":"Beginner","topic":"Two Pointer","companies":["FB","Amazon"],"sheet":"NeetCode 150"}
+    ]},
+    { "id":"twoptr","icon":"👈👉","title":"Two Pointers","questions":[
+      {"title":"Book of Evil","platform":"CF","url":"https://codeforces.com/problemset/problem/279/B","rating":"1400","level":"Intermediate","topic":"Binary Search/TP","companies":[],"sheet":"CF Ladder"},
+      {"title":"Sereja and Suffixes","platform":"CF","url":"https://codeforces.com/problemset/problem/381/A","rating":"1200","level":"Beginner","topic":"Array Traversal","companies":[],"sheet":"CF Ladder"},
+      {"title":"Boats Competition","platform":"CF","url":"https://codeforces.com/problemset/problem/1399/C","rating":"1400","level":"Intermediate","topic":"Two Pointers","companies":[],"sheet":"CF Ladder"},
+      {"title":"Pairs","platform":"CF","url":"https://codeforces.com/problemset/problem/1169/B","rating":"1100","level":"Beginner","topic":"Two Pointers","companies":[],"sheet":"CF Ladder"},
+      {"title":"Heaters","platform":"CF","url":"https://codeforces.com/problemset/problem/1066/B","rating":"1400","level":"Intermediate","topic":"Two Pointers","companies":[],"sheet":"CF Ladder"},
+      {"title":"Strange Birthday Party","platform":"CF","url":"https://codeforces.com/problemset/problem/1538/E","rating":"1400","level":"Intermediate","topic":"Greedy/TP","companies":[],"sheet":"CF Ladder"},
+      {"title":"Two Sum II - Input Array Is Sorted","platform":"LC","url":"https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/","rating":"Medium","level":"Beginner","topic":"Two Pointers","companies":["Amazon","Microsoft"],"sheet":"NeetCode 150"},
+      {"title":"Container With Most Water","platform":"LC","url":"https://leetcode.com/problems/container-with-most-water/","rating":"Medium","level":"Intermediate","topic":"Two Pointers","companies":["Google","Amazon"],"sheet":"Striver's A2Z"},
+      {"title":"3Sum","platform":"LC","url":"https://leetcode.com/problems/3sum/","rating":"Medium","level":"Intermediate","topic":"Two Pointers","companies":["Google","Amazon","FB"],"sheet":"NeetCode 150"},
+      {"title":"Trapping Rain Water","platform":"LC","url":"https://leetcode.com/problems/trapping-rain-water/","rating":"Hard","level":"Advanced","topic":"Two Pointers","companies":["Amazon","Google","Microsoft"],"sheet":"Striver's A2Z"}
+    ]},
+    { "id":"binsearch","icon":"🔍","title":"Binary Search","questions":[
+      {"title":"Maximum Median","platform":"CF","url":"https://codeforces.com/problemset/problem/1201/C","rating":"1500","level":"Intermediate","topic":"BS on Answer","companies":[],"sheet":"CF Ladder"},
+      {"title":"Present","platform":"CF","url":"https://codeforces.com/problemset/problem/460/C","rating":"1500","level":"Intermediate","topic":"BS on Answer","companies":[],"sheet":"CF Ladder"},
+      {"title":"Karen and Coffee","platform":"CF","url":"https://codeforces.com/problemset/problem/816/B","rating":"1600","level":"Intermediate","topic":"Prefix Sum + BS","companies":[],"sheet":"CF Ladder"},
+      {"title":"Magic Ship","platform":"CF","url":"https://codeforces.com/problemset/problem/1117/C","rating":"1600","level":"Intermediate","topic":"BS on Answer","companies":[],"sheet":"CF Ladder"},
+      {"title":"Berry Jam","platform":"CF","url":"https://codeforces.com/problemset/problem/1278/C","rating":"1700","level":"Advanced","topic":"BS + DFS","companies":[],"sheet":"CF Ladder"},
+      {"title":"Dijkstra?","platform":"CF","url":"https://codeforces.com/problemset/problem/20/C","rating":"1500","level":"Intermediate","topic":"Shortest Path","companies":[],"sheet":"CF Ladder"},
+      {"title":"Search in Rotated Sorted Array","platform":"LC","url":"https://leetcode.com/problems/search-in-rotated-sorted-array/","rating":"Medium","level":"Intermediate","topic":"Binary Search","companies":["Amazon","Microsoft","Google"],"sheet":"Striver's A2Z"},
+      {"title":"Koko Eating Bananas","platform":"LC","url":"https://leetcode.com/problems/koko-eating-bananas/","rating":"Medium","level":"Intermediate","topic":"BS on Answer","companies":["Amazon"],"sheet":"NeetCode 150"},
+      {"title":"Find Minimum in Rotated Sorted Array","platform":"LC","url":"https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/","rating":"Medium","level":"Intermediate","topic":"Binary Search","companies":["Amazon","Microsoft"],"sheet":"NeetCode 150"},
+      {"title":"Capacity to Ship Packages Within D Days","platform":"LC","url":"https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/","rating":"Medium","level":"Intermediate","topic":"BS on Answer","companies":["Amazon"],"sheet":"Striver's A2Z"}
+    ]},
+    { "id":"hashing","icon":"🗺️","title":"Hashing & Maps","questions":[
+      {"title":"Registration System","platform":"CF","url":"https://codeforces.com/problemset/problem/4/C","rating":"1300","level":"Beginner","topic":"HashMap","companies":[],"sheet":"CF Ladder"},
+      {"title":"Fishy Numbers","platform":"CF","url":"https://codeforces.com/problemset/problem/1536/B","rating":"1200","level":"Beginner","topic":"Counting","companies":[],"sheet":"CF Ladder"},
+      {"title":"K-th Not Divisible by n","platform":"CF","url":"https://codeforces.com/problemset/problem/1352/C","rating":"1000","level":"Beginner","topic":"Math/Map","companies":[],"sheet":"CF Ladder"},
+      {"title":"Two Rabbits","platform":"CF","url":"https://codeforces.com/problemset/problem/1144/C","rating":"1000","level":"Beginner","topic":"Math","companies":[],"sheet":"CF Ladder"},
+      {"title":"Iahub and Permutations","platform":"CF","url":"https://codeforces.com/problemset/problem/340/E","rating":"1700","level":"Advanced","topic":"Counting/Inclusion-Exclusion","companies":[],"sheet":"CF Ladder"},
+      {"title":"Two Sum","platform":"LC","url":"https://leetcode.com/problems/two-sum/","rating":"Easy","level":"Beginner","topic":"HashMap","companies":["Amazon","Google","FB"],"sheet":"Blind 75"},
+      {"title":"Longest Consecutive Sequence","platform":"LC","url":"https://leetcode.com/problems/longest-consecutive-sequence/","rating":"Medium","level":"Intermediate","topic":"HashSet","companies":["Google","FB","Amazon"],"sheet":"NeetCode 150"},
+      {"title":"Top K Frequent Elements","platform":"LC","url":"https://leetcode.com/problems/top-k-frequent-elements/","rating":"Medium","level":"Intermediate","topic":"Heap+Map","companies":["Amazon","FB"],"sheet":"NeetCode 150"},
+      {"title":"Subarray Sum Equals K","platform":"LC","url":"https://leetcode.com/problems/subarray-sum-equals-k/","rating":"Medium","level":"Intermediate","topic":"Prefix Sum+Map","companies":["FB","Google","Amazon"],"sheet":"Striver's A2Z"},
+      {"title":"Find All Anagrams in a String","platform":"LC","url":"https://leetcode.com/problems/find-all-anagrams-in-a-string/","rating":"Medium","level":"Intermediate","topic":"Sliding Window+Map","companies":["FB","Amazon"],"sheet":"NeetCode 150"}
+    ]},
+    { "id":"stackq","icon":"📚","title":"Stack & Queue","questions":[
+      {"title":"Minimal String","platform":"CF","url":"https://codeforces.com/problemset/problem/797/C","rating":"1500","level":"Intermediate","topic":"Stack","companies":[],"sheet":"CF Ladder"},
+      {"title":"Bindian Signalizing","platform":"CF","url":"https://codeforces.com/problemset/problem/5/E","rating":"2000","level":"Advanced","topic":"Monotonic Stack","companies":[],"sheet":"CF Ladder"},
+      {"title":"Sereja and Brackets","platform":"CF","url":"https://codeforces.com/problemset/problem/380/C","rating":"1500","level":"Intermediate","topic":"Stack","companies":[],"sheet":"CF Ladder"},
+      {"title":"Labyrinth","platform":"CF","url":"https://codeforces.com/problemset/problem/1063/B","rating":"1900","level":"Advanced","topic":"0-1 BFS/Deque","companies":[],"sheet":"CF Ladder"},
+      {"title":"Restructuring Company","platform":"CF","url":"https://codeforces.com/problemset/problem/566/D","rating":"1600","level":"Intermediate","topic":"Union Find","companies":[],"sheet":"CF Ladder"},
+      {"title":"Valid Parentheses","platform":"LC","url":"https://leetcode.com/problems/valid-parentheses/","rating":"Easy","level":"Beginner","topic":"Stack","companies":["Amazon","Google","Microsoft"],"sheet":"Blind 75"},
+      {"title":"Daily Temperatures","platform":"LC","url":"https://leetcode.com/problems/daily-temperatures/","rating":"Medium","level":"Intermediate","topic":"Monotonic Stack","companies":["Amazon","Google"],"sheet":"NeetCode 150"},
+      {"title":"Largest Rectangle in Histogram","platform":"LC","url":"https://leetcode.com/problems/largest-rectangle-in-histogram/","rating":"Hard","level":"Advanced","topic":"Monotonic Stack","companies":["Amazon","Google","Goldman Sachs"],"sheet":"Striver's A2Z"},
+      {"title":"Min Stack","platform":"LC","url":"https://leetcode.com/problems/min-stack/","rating":"Medium","level":"Beginner","topic":"Stack Design","companies":["Amazon","Google"],"sheet":"NeetCode 150"},
+      {"title":"Decode String","platform":"LC","url":"https://leetcode.com/problems/decode-string/","rating":"Medium","level":"Intermediate","topic":"Stack","companies":["Google","Amazon"],"sheet":"Striver's A2Z"}
+    ]},
+    { "id":"graphs","icon":"🕸️","title":"Graphs","questions":[
+      {"title":"Fox and Names","platform":"CF","url":"https://codeforces.com/problemset/problem/510/C","rating":"1300","level":"Beginner","topic":"Topological Sort","companies":[],"sheet":"CF Ladder"},
+      {"title":"Kefa and Park","platform":"CF","url":"https://codeforces.com/problemset/problem/580/C","rating":"1400","level":"Beginner","topic":"DFS/BFS","companies":[],"sheet":"CF Ladder"},
+      {"title":"Game on Tree","platform":"CF","url":"https://codeforces.com/problemset/problem/277/C","rating":"1700","level":"Advanced","topic":"Tree DP/Expected Value","companies":[],"sheet":"CF Ladder"},
+      {"title":"Ice Skating","platform":"CF","url":"https://codeforces.com/problemset/problem/217/A","rating":"1300","level":"Beginner","topic":"Union Find","companies":[],"sheet":"CF Ladder"},
+      {"title":"Restructuring Company","platform":"CF","url":"https://codeforces.com/problemset/problem/566/D","rating":"1600","level":"Intermediate","topic":"Union Find","companies":[],"sheet":"CF Ladder"},
+      {"title":"Dijkstra?","platform":"CF","url":"https://codeforces.com/problemset/problem/20/C","rating":"1500","level":"Intermediate","topic":"Dijkstra","companies":[],"sheet":"CF Ladder"},
+      {"title":"Number of Islands","platform":"LC","url":"https://leetcode.com/problems/number-of-islands/","rating":"Medium","level":"Intermediate","topic":"BFS/DFS","companies":["Amazon","Google","FB"],"sheet":"NeetCode 150"},
+      {"title":"Course Schedule","platform":"LC","url":"https://leetcode.com/problems/course-schedule/","rating":"Medium","level":"Intermediate","topic":"Topological Sort","companies":["Amazon","Google","FB"],"sheet":"Striver's A2Z"},
+      {"title":"Network Delay Time","platform":"LC","url":"https://leetcode.com/problems/network-delay-time/","rating":"Medium","level":"Intermediate","topic":"Dijkstra","companies":["Amazon","Google"],"sheet":"NeetCode 150"},
+      {"title":"Number of Provinces","platform":"LC","url":"https://leetcode.com/problems/number-of-provinces/","rating":"Medium","level":"Intermediate","topic":"Union Find","companies":["Amazon","Bloomberg"],"sheet":"Striver's A2Z"}
+    ]},
+    { "id":"dp","icon":"🧮","title":"Dynamic Programming","questions":[
+      {"title":"Cut Ribbon","platform":"CF","url":"https://codeforces.com/problemset/problem/189/A","rating":"1300","level":"Beginner","topic":"1D DP","companies":[],"sheet":"CF Ladder"},
+      {"title":"Bicolorings","platform":"CF","url":"https://codeforces.com/problemset/problem/1051/D","rating":"1600","level":"Intermediate","topic":"DP on Grid","companies":[],"sheet":"CF Ladder"},
+      {"title":"Iahub and Permutations","platform":"CF","url":"https://codeforces.com/problemset/problem/340/E","rating":"1700","level":"Advanced","topic":"DP + Inclusion-Exclusion","companies":[],"sheet":"CF Ladder"},
+      {"title":"Round Subset","platform":"CF","url":"https://codeforces.com/problemset/problem/837/D","rating":"2000","level":"Advanced","topic":"Knapsack DP","companies":[],"sheet":"CF Ladder"},
+      {"title":"Palindrome Degree","platform":"CF","url":"https://codeforces.com/problemset/problem/7/D","rating":"1900","level":"Advanced","topic":"Palindrome DP","companies":[],"sheet":"CF Ladder"},
+      {"title":"Climbing Stairs","platform":"LC","url":"https://leetcode.com/problems/climbing-stairs/","rating":"Easy","level":"Beginner","topic":"1D DP","companies":["Amazon","Adobe"],"sheet":"Blind 75"},
+      {"title":"Coin Change","platform":"LC","url":"https://leetcode.com/problems/coin-change/","rating":"Medium","level":"Intermediate","topic":"Unbounded Knapsack","companies":["Amazon","Google","Goldman Sachs"],"sheet":"NeetCode 150"},
+      {"title":"Longest Increasing Subsequence","platform":"LC","url":"https://leetcode.com/problems/longest-increasing-subsequence/","rating":"Medium","level":"Intermediate","topic":"DP / Patience Sort","companies":["Amazon","Microsoft"],"sheet":"Striver's A2Z"},
+      {"title":"Longest Common Subsequence","platform":"LC","url":"https://leetcode.com/problems/longest-common-subsequence/","rating":"Medium","level":"Intermediate","topic":"2D DP","companies":["Amazon","Google","Bloomberg"],"sheet":"NeetCode 150"},
+      {"title":"Burst Balloons","platform":"LC","url":"https://leetcode.com/problems/burst-balloons/","rating":"Hard","level":"Advanced","topic":"Interval DP","companies":["Google","Amazon"],"sheet":"Striver's A2Z"}
+    ]},
+    { "id":"trees","icon":"🌳","title":"Trees","questions":[
+      {"title":"Kefa and Park","platform":"CF","url":"https://codeforces.com/problemset/problem/580/C","rating":"1400","level":"Beginner","topic":"DFS on Tree","companies":[],"sheet":"CF Ladder"},
+      {"title":"Journey","platform":"CF","url":"https://codeforces.com/problemset/problem/839/C","rating":"1600","level":"Intermediate","topic":"DFS on Tree","companies":[],"sheet":"CF Ladder"},
+      {"title":"Tree Problem","platform":"CF","url":"https://codeforces.com/problemset/problem/1076/E","rating":"1600","level":"Intermediate","topic":"Tree DP","companies":[],"sheet":"CF Ladder"},
+      {"title":"Game on Tree","platform":"CF","url":"https://codeforces.com/problemset/problem/277/C","rating":"1700","level":"Advanced","topic":"Tree DP","companies":[],"sheet":"CF Ladder"},
+      {"title":"Recovering BST","platform":"CF","url":"https://codeforces.com/problemset/problem/1025/D","rating":"2300","level":"Advanced","topic":"Interval DP on Tree","companies":[],"sheet":"CF Ladder"},
+      {"title":"Binary Tree Level Order Traversal","platform":"LC","url":"https://leetcode.com/problems/binary-tree-level-order-traversal/","rating":"Medium","level":"Beginner","topic":"BFS on Tree","companies":["Amazon","Microsoft","Google"],"sheet":"NeetCode 150"},
+      {"title":"Diameter of Binary Tree","platform":"LC","url":"https://leetcode.com/problems/diameter-of-binary-tree/","rating":"Easy","level":"Beginner","topic":"Tree DFS","companies":["FB","Google"],"sheet":"Blind 75"},
+      {"title":"Lowest Common Ancestor of a Binary Tree","platform":"LC","url":"https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/","rating":"Medium","level":"Intermediate","topic":"LCA","companies":["Amazon","FB","Google"],"sheet":"Striver's A2Z"},
+      {"title":"Binary Tree Maximum Path Sum","platform":"LC","url":"https://leetcode.com/problems/binary-tree-maximum-path-sum/","rating":"Hard","level":"Advanced","topic":"Tree DP","companies":["Amazon","FB"],"sheet":"Blind 75"},
+      {"title":"Serialize and Deserialize Binary Tree","platform":"LC","url":"https://leetcode.com/problems/serialize-and-deserialize-binary-tree/","rating":"Hard","level":"Advanced","topic":"Tree Design","companies":["Google","FB","Amazon"],"sheet":"NeetCode 150"}
+    ]},
+    { "id":"greedy","icon":"💡","title":"Greedy & Bit Manipulation","questions":[
+      {"title":"XOR-ranges","platform":"CF","url":"https://codeforces.com/problemset/problem/1456/B","rating":"1400","level":"Intermediate","topic":"XOR/Bits","companies":[],"sheet":"CF Ladder"},
+      {"title":"Remove Smallest","platform":"CF","url":"https://codeforces.com/problemset/problem/1338/A","rating":"800","level":"Beginner","topic":"Greedy/Sorting","companies":[],"sheet":"CF Ladder"},
+      {"title":"In Search of an Easy Problem","platform":"CF","url":"https://codeforces.com/problemset/problem/1030/A","rating":"800","level":"Beginner","topic":"Greedy","companies":[],"sheet":"CF Ladder"},
+      {"title":"Task On The Line","platform":"CF","url":"https://codeforces.com/problemset/problem/1367/D","rating":"1500","level":"Intermediate","topic":"Greedy","companies":[],"sheet":"CF Ladder"},
+      {"title":"Party","platform":"CF","url":"https://codeforces.com/problemset/problem/115/A","rating":"1200","level":"Beginner","topic":"Greedy/Tree","companies":[],"sheet":"CF Ladder"},
+      {"title":"Single Number","platform":"LC","url":"https://leetcode.com/problems/single-number/","rating":"Easy","level":"Beginner","topic":"XOR","companies":["Amazon","Apple"],"sheet":"Blind 75"},
+      {"title":"Counting Bits","platform":"LC","url":"https://leetcode.com/problems/counting-bits/","rating":"Easy","level":"Beginner","topic":"DP+Bits","companies":["Amazon"],"sheet":"NeetCode 150"},
+      {"title":"Jump Game","platform":"LC","url":"https://leetcode.com/problems/jump-game/","rating":"Medium","level":"Intermediate","topic":"Greedy","companies":["Amazon","Microsoft"],"sheet":"NeetCode 150"},
+      {"title":"Non-overlapping Intervals","platform":"LC","url":"https://leetcode.com/problems/non-overlapping-intervals/","rating":"Medium","level":"Intermediate","topic":"Greedy","companies":["Google","FB"],"sheet":"NeetCode 150"},
+      {"title":"Partition Labels","platform":"LC","url":"https://leetcode.com/problems/partition-labels/","rating":"Medium","level":"Intermediate","topic":"Greedy","companies":["Google","Amazon"],"sheet":"Striver's A2Z"}
+    ]}
+  ]
+}
