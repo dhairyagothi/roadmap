@@ -889,3 +889,64 @@ body {
 .pq-prereq-panel[open] > summary { color: #a7f3d0; }
 .pq-prereq-row { padding: 6px 10px; }
 .pq-prereq-note { font-size: 10px; color: var(--muted); line-height: 1.4; }
+
+/* ─── SHEETS FILTER BAR ─────────────────────────────────────── */
+.sheets-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding: 10px 0 4px;
+}
+
+.sheets-filter {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 12px;
+  font-family: inherit;
+  font-weight: 600;
+  transition: all 0.18s ease;
+}
+
+.sheets-filter:hover {
+  background: #1f1a2e;
+  color: var(--text);
+}
+
+.sheets-filter.active {
+  background: linear-gradient(120deg, #7c3aed, #2563eb);
+  border-color: #7c3aed;
+  color: #fff;
+}
+
+/* ─── SHEETS DONE-STATE ─────────────────────────────────────── */
+.sheets-q-done {
+  opacity: 0.55;
+}
+
+.pq-title-done {
+  text-decoration: line-through;
+  color: #5a5070 !important;
+}
+
+/* ─── TOPIC TAG ─────────────────────────────────────────────── */
+.pq-topic-tag {
+  color: #6ee7b7;
+  font-weight: normal;
+  font-size: 10px;
+  margin-left: 8px;
+}
+
+/* ─── SHEETS CHECKBOX ───────────────────────────────────────── */
+.sheets-cb {
+  width: 14px;
+  height: 14px;
+  accent-color: #7c3aed;
+  cursor: pointer;
+  flex-shrink: 0;
+  margin-top: 2px;
+}

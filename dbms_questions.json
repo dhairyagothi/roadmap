@@ -1,37 +1,111 @@
 {
-  "meta": { "sources": ["Top Interview Questions", "SQL 50", "Company-Tagged"] },
+  "meta": { "sources": ["SQL 50", "Top Interview 150", "Company-Tagged LC", "LeetCode Study Plan"] },
   "categories": [
     {
-      "id": "sql_basics",
-      "icon": "📝",
-      "title": "SQL Basics & Queries",
+      "id": "sql_select",
+      "icon": "🔎",
+      "title": "SELECT & Filtering",
       "questions": [
-        { "title": "Find Second Highest Salary", "platform": "LC", "url": "https://leetcode.com/problems/second-highest-salary/", "rating": "Medium", "level": "Beginner", "topic": "SQL", "companies": ["Amazon", "Microsoft"], "sheet": "SQL 50" },
-        { "title": "Combine Two Tables", "platform": "LC", "url": "https://leetcode.com/problems/combine-two-tables/", "rating": "Easy", "level": "Beginner", "topic": "SQL Joins", "companies": ["Apple", "Amazon"], "sheet": "SQL 50" },
-        { "title": "Employees Earning More Than Their Managers", "platform": "LC", "url": "https://leetcode.com/problems/employees-earning-more-than-their-managers/", "rating": "Easy", "level": "Beginner", "topic": "SQL Joins", "companies": ["Amazon", "Google"], "sheet": "SQL 50" },
-        { "title": "Duplicate Emails", "platform": "LC", "url": "https://leetcode.com/problems/duplicate-emails/", "rating": "Easy", "level": "Beginner", "topic": "SQL Group By", "companies": ["Amazon", "Uber"], "sheet": "SQL 50" }
+        { "title": "Recyclable and Low Fat Products", "platform": "LC", "url": "https://leetcode.com/problems/recyclable-and-low-fat-products/", "rating": "Easy", "topic": "SELECT / WHERE", "companies": ["Amazon"], "sheet": "SQL 50" },
+        { "title": "Find Customer Referee", "platform": "LC", "url": "https://leetcode.com/problems/find-customer-referee/", "rating": "Easy", "topic": "NULL Handling", "companies": ["Google"], "sheet": "SQL 50" },
+        { "title": "Big Countries", "platform": "LC", "url": "https://leetcode.com/problems/big-countries/", "rating": "Easy", "topic": "WHERE / OR", "companies": ["Amazon"], "sheet": "SQL 50" },
+        { "title": "Article Views I", "platform": "LC", "url": "https://leetcode.com/problems/article-views-i/", "rating": "Easy", "topic": "Self Join / WHERE", "companies": ["FB"], "sheet": "SQL 50" },
+        { "title": "Invalid Tweets", "platform": "LC", "url": "https://leetcode.com/problems/invalid-tweets/", "rating": "Easy", "topic": "String Functions", "companies": ["Twitter"], "sheet": "SQL 50" },
+        { "title": "Patients With a Condition", "platform": "LC", "url": "https://leetcode.com/problems/patients-with-a-condition/", "rating": "Easy", "topic": "LIKE / String Match", "companies": ["Amazon"], "sheet": "SQL 50" },
+        { "title": "Fix Names in a Table", "platform": "LC", "url": "https://leetcode.com/problems/fix-names-in-a-table/", "rating": "Easy", "topic": "String Functions", "companies": ["Google"], "sheet": "SQL 50" },
+        { "title": "Not Boring Movies", "platform": "LC", "url": "https://leetcode.com/problems/not-boring-movies/", "rating": "Easy", "topic": "WHERE + ORDER BY", "companies": ["Netflix"], "sheet": "Top Interview 150" }
+      ]
+    },
+    {
+      "id": "sql_joins",
+      "icon": "🔗",
+      "title": "JOINs",
+      "questions": [
+        { "title": "Combine Two Tables", "platform": "LC", "url": "https://leetcode.com/problems/combine-two-tables/", "rating": "Easy", "topic": "LEFT JOIN", "companies": ["Apple", "Amazon"], "sheet": "SQL 50" },
+        { "title": "Employees Earning More Than Their Managers", "platform": "LC", "url": "https://leetcode.com/problems/employees-earning-more-than-their-managers/", "rating": "Easy", "topic": "Self Join", "companies": ["Amazon", "Google"], "sheet": "SQL 50" },
+        { "title": "Customer Who Visited but Did Not Make Any Transactions", "platform": "LC", "url": "https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/", "rating": "Easy", "topic": "LEFT JOIN + IS NULL", "companies": ["Amazon"], "sheet": "SQL 50" },
+        { "title": "Rising Temperature", "platform": "LC", "url": "https://leetcode.com/problems/rising-temperature/", "rating": "Easy", "topic": "Self Join / DATEDIFF", "companies": ["Amazon", "Microsoft"], "sheet": "SQL 50" },
+        { "title": "Average Time of Process per Machine", "platform": "LC", "url": "https://leetcode.com/problems/average-time-of-process-per-machine/", "rating": "Easy", "topic": "Self Join + AVG", "companies": ["Google"], "sheet": "SQL 50" },
+        { "title": "Employee Bonus", "platform": "LC", "url": "https://leetcode.com/problems/employee-bonus/", "rating": "Easy", "topic": "LEFT JOIN + NULL", "companies": ["Amazon", "Google"], "sheet": "SQL 50" },
+        { "title": "Students and Examinations", "platform": "LC", "url": "https://leetcode.com/problems/students-and-examinations/", "rating": "Easy", "topic": "CROSS JOIN + GROUP BY", "companies": ["Microsoft"], "sheet": "SQL 50" },
+        { "title": "Managers with at Least 5 Direct Reports", "platform": "LC", "url": "https://leetcode.com/problems/managers-with-at-least-5-direct-reports/", "rating": "Medium", "topic": "INNER JOIN + GROUP BY + HAVING", "companies": ["Amazon", "FB"], "sheet": "SQL 50" },
+        { "title": "Confirmation Rate", "platform": "LC", "url": "https://leetcode.com/problems/confirmation-rate/", "rating": "Medium", "topic": "LEFT JOIN + AVG + CASE", "companies": ["Google"], "sheet": "SQL 50" },
+        { "title": "Product Sales Analysis I", "platform": "LC", "url": "https://leetcode.com/problems/product-sales-analysis-i/", "rating": "Easy", "topic": "JOIN", "companies": ["Amazon"], "sheet": "SQL 50" }
+      ]
+    },
+    {
+      "id": "sql_aggregation",
+      "icon": "📊",
+      "title": "Aggregation & GROUP BY",
+      "questions": [
+        { "title": "Duplicate Emails", "platform": "LC", "url": "https://leetcode.com/problems/duplicate-emails/", "rating": "Easy", "topic": "GROUP BY + HAVING", "companies": ["Amazon", "Uber"], "sheet": "SQL 50" },
+        { "title": "Count Salary Categories", "platform": "LC", "url": "https://leetcode.com/problems/count-salary-categories/", "rating": "Medium", "topic": "CASE + GROUP BY + UNION", "companies": ["Google"], "sheet": "SQL 50" },
+        { "title": "Queries Quality and Percentage", "platform": "LC", "url": "https://leetcode.com/problems/queries-quality-and-percentage/", "rating": "Easy", "topic": "AVG + CASE + ROUND", "companies": ["FB"], "sheet": "SQL 50" },
+        { "title": "Monthly Transactions I", "platform": "LC", "url": "https://leetcode.com/problems/monthly-transactions-i/", "rating": "Medium", "topic": "GROUP BY + CASE + SUM", "companies": ["Amazon", "Stripe"], "sheet": "SQL 50" },
+        { "title": "Immediate Food Delivery II", "platform": "LC", "url": "https://leetcode.com/problems/immediate-food-delivery-ii/", "rating": "Medium", "topic": "MIN + CASE + GROUP BY", "companies": ["Doordash"], "sheet": "SQL 50" },
+        { "title": "Game Play Analysis IV", "platform": "LC", "url": "https://leetcode.com/problems/game-play-analysis-iv/", "rating": "Medium", "topic": "MIN + DATE + ROUND", "companies": ["Google", "FB"], "sheet": "SQL 50" },
+        { "title": "User Activity for the Past 30 Days I", "platform": "LC", "url": "https://leetcode.com/problems/user-activity-for-the-past-30-days-i/", "rating": "Easy", "topic": "DATEDIFF + COUNT DISTINCT", "companies": ["Amazon"], "sheet": "SQL 50" },
+        { "title": "Project Employees I", "platform": "LC", "url": "https://leetcode.com/problems/project-employees-i/", "rating": "Easy", "topic": "JOIN + AVG + ROUND", "companies": ["Google"], "sheet": "SQL 50" }
+      ]
+    },
+    {
+      "id": "sql_sorting",
+      "icon": "🔢",
+      "title": "Sorting, Limits & Subqueries",
+      "questions": [
+        { "title": "Find Second Highest Salary", "platform": "LC", "url": "https://leetcode.com/problems/second-highest-salary/", "rating": "Medium", "topic": "LIMIT + OFFSET / Subquery", "companies": ["Amazon", "Microsoft"], "sheet": "SQL 50" },
+        { "title": "Customer Order Frequency", "platform": "LC", "url": "https://leetcode.com/problems/customer-order-frequency/", "rating": "Easy", "topic": "JOIN + GROUP BY + HAVING", "companies": ["Amazon"], "sheet": "SQL 50" },
+        { "title": "Biggest Single Number", "platform": "LC", "url": "https://leetcode.com/problems/biggest-single-number/", "rating": "Easy", "topic": "Subquery + MAX", "companies": ["Google"], "sheet": "SQL 50" },
+        { "title": "Second Highest Salary", "platform": "LC", "url": "https://leetcode.com/problems/second-highest-salary/", "rating": "Medium", "topic": "DENSE_RANK / Subquery", "companies": ["Amazon", "Apple"], "sheet": "Top Interview 150" },
+        { "title": "Exchange Seats", "platform": "LC", "url": "https://leetcode.com/problems/exchange-seats/", "rating": "Medium", "topic": "CASE + MOD", "companies": ["Google", "Amazon"], "sheet": "SQL 50" },
+        { "title": "Movie Rating", "platform": "LC", "url": "https://leetcode.com/problems/movie-rating/", "rating": "Medium", "topic": "UNION + GROUP BY + ORDER BY", "companies": ["Netflix"], "sheet": "SQL 50" },
+        { "title": "Restaurant Growth", "platform": "LC", "url": "https://leetcode.com/problems/restaurant-growth/", "rating": "Medium", "topic": "Window SUM + Date Filtering", "companies": ["Doordash"], "sheet": "SQL 50" },
+        { "title": "Friend Requests II: Who Has the Most Friends", "platform": "LC", "url": "https://leetcode.com/problems/friend-requests-ii-who-has-the-most-friends/", "rating": "Medium", "topic": "UNION ALL + GROUP BY + LIMIT", "companies": ["FB"], "sheet": "SQL 50" }
+      ]
+    },
+    {
+      "id": "sql_window",
+      "icon": "🪟",
+      "title": "Window Functions",
+      "questions": [
+        { "title": "Rank Scores", "platform": "LC", "url": "https://leetcode.com/problems/rank-scores/", "rating": "Medium", "topic": "DENSE_RANK / RANK", "companies": ["Amazon"], "sheet": "SQL 50" },
+        { "title": "Nth Highest Salary", "platform": "LC", "url": "https://leetcode.com/problems/nth-highest-salary/", "rating": "Medium", "topic": "DENSE_RANK + CTE", "companies": ["Amazon", "Google"], "sheet": "SQL 50" },
+        { "title": "Department Top Three Salaries", "platform": "LC", "url": "https://leetcode.com/problems/department-top-three-salaries/", "rating": "Hard", "topic": "DENSE_RANK over PARTITION", "companies": ["Amazon", "Microsoft"], "sheet": "SQL 50" },
+        { "title": "Consecutive Numbers", "platform": "LC", "url": "https://leetcode.com/problems/consecutive-numbers/", "rating": "Medium", "topic": "LAG / LEAD", "companies": ["Amazon"], "sheet": "SQL 50" },
+        { "title": "Last Person to Fit in the Bus", "platform": "LC", "url": "https://leetcode.com/problems/last-person-to-fit-in-the-bus/", "rating": "Medium", "topic": "Running SUM / Window", "companies": ["Amazon"], "sheet": "SQL 50" },
+        { "title": "Count Salary Categories", "platform": "LC", "url": "https://leetcode.com/problems/count-salary-categories/", "rating": "Medium", "topic": "CASE + Window", "companies": ["Google"], "sheet": "SQL 50" },
+        { "title": "Find the Quiet Students in All Exams", "platform": "LC", "url": "https://leetcode.com/problems/find-the-quiet-students-in-all-exams/", "rating": "Hard", "topic": "Window MIN/MAX + PARTITION", "companies": ["Amazon"], "sheet": "Top Interview 150" },
+        { "title": "Department Highest Salary", "platform": "LC", "url": "https://leetcode.com/problems/department-highest-salary/", "rating": "Medium", "topic": "Subquery + MAX GROUP BY", "companies": ["Amazon", "Microsoft"], "sheet": "Top Interview 150" }
+      ]
+    },
+    {
+      "id": "sql_advanced",
+      "icon": "🔥",
+      "title": "Advanced SQL (CTEs, EXISTS, CASE)",
+      "questions": [
+        { "title": "Investments in 2016", "platform": "LC", "url": "https://leetcode.com/problems/investments-in-2016/", "rating": "Medium", "topic": "EXISTS / IN + Group", "companies": ["Amazon"], "sheet": "SQL 50" },
+        { "title": "Delete Duplicate Emails", "platform": "LC", "url": "https://leetcode.com/problems/delete-duplicate-emails/", "rating": "Easy", "topic": "DELETE with Subquery", "companies": ["Google", "Amazon"], "sheet": "SQL 50" },
+        { "title": "Trips and Users", "platform": "LC", "url": "https://leetcode.com/problems/trips-and-users/", "rating": "Hard", "topic": "JOIN + CASE + ROUND", "companies": ["Uber", "Lyft"], "sheet": "SQL 50" },
+        { "title": "Report Contiguous Dates", "platform": "LC", "url": "https://leetcode.com/problems/report-contiguous-dates/", "rating": "Hard", "topic": "CTE + ROW_NUMBER + UNION", "companies": ["Amazon"], "sheet": "Top Interview 150" },
+        { "title": "Human Traffic of Stadium", "platform": "LC", "url": "https://leetcode.com/problems/human-traffic-of-stadium/", "rating": "Hard", "topic": "CTE + LAG/LEAD", "companies": ["Amazon", "Google"], "sheet": "SQL 50" },
+        { "title": "Get the Second Most Recent Activity", "platform": "LC", "url": "https://leetcode.com/problems/get-the-second-most-recent-activity/", "rating": "Hard", "topic": "ROW_NUMBER + PARTITION + CTE", "companies": ["Google"], "sheet": "Top Interview 150" },
+        { "title": "New Users Daily Count", "platform": "LC", "url": "https://leetcode.com/problems/new-users-daily-count/", "rating": "Medium", "topic": "Subquery + Date + COUNT", "companies": ["FB"], "sheet": "Top Interview 150" },
+        { "title": "Active Businesses", "platform": "LC", "url": "https://leetcode.com/problems/active-businesses/", "rating": "Medium", "topic": "AVG + Subquery + HAVING", "companies": ["Amazon"], "sheet": "Top Interview 150" }
       ]
     },
     {
       "id": "dbms_theory",
       "icon": "📚",
-      "title": "Core DBMS Concepts",
+      "title": "Core DBMS Theory",
       "questions": [
-        { "title": "What is ACID properties?", "platform": "Theory", "url": "#", "rating": "Theory", "level": "Intermediate", "topic": "Transactions", "companies": ["All"], "sheet": "Top Interview" },
-        { "title": "Explain Normalization (1NF to BCNF)", "platform": "Theory", "url": "#", "rating": "Theory", "level": "Intermediate", "topic": "Database Design", "companies": ["All"], "sheet": "Top Interview" },
-        { "title": "What are the different types of Joins?", "platform": "Theory", "url": "#", "rating": "Theory", "level": "Beginner", "topic": "SQL", "companies": ["All"], "sheet": "Top Interview" },
-        { "title": "Explain Indexing and its types (B-Tree, Hash)", "platform": "Theory", "url": "#", "rating": "Theory", "level": "Advanced", "topic": "Performance", "companies": ["Amazon", "Google"], "sheet": "Top Interview" }
-      ]
-    },
-    {
-      "id": "advanced_sql",
-      "icon": "🔥",
-      "title": "Advanced SQL",
-      "questions": [
-        { "title": "Nth Highest Salary", "platform": "LC", "url": "https://leetcode.com/problems/nth-highest-salary/", "rating": "Medium", "level": "Intermediate", "topic": "SQL Window Functions", "companies": ["Amazon", "Google"], "sheet": "SQL 50" },
-        { "title": "Department Top Three Salaries", "platform": "LC", "url": "https://leetcode.com/problems/department-top-three-salaries/", "rating": "Hard", "level": "Advanced", "topic": "SQL Window Functions", "companies": ["Amazon", "Microsoft"], "sheet": "SQL 50" },
-        { "title": "Rank Scores", "platform": "LC", "url": "https://leetcode.com/problems/rank-scores/", "rating": "Medium", "level": "Intermediate", "topic": "SQL Window Functions", "companies": ["Amazon"], "sheet": "SQL 50" },
-        { "title": "Consecutive Numbers", "platform": "LC", "url": "https://leetcode.com/problems/consecutive-numbers/", "rating": "Medium", "level": "Intermediate", "topic": "SQL", "companies": ["Amazon"], "sheet": "SQL 50" }
+        { "title": "What is ACID properties?", "platform": "Theory", "url": "#", "rating": "Theory", "topic": "Transactions", "companies": ["All"], "sheet": "Top Interview" },
+        { "title": "Explain Normalization (1NF to BCNF)", "platform": "Theory", "url": "#", "rating": "Theory", "topic": "Database Design", "companies": ["All"], "sheet": "Top Interview" },
+        { "title": "What are the different types of Joins?", "platform": "Theory", "url": "#", "rating": "Theory", "topic": "SQL Joins", "companies": ["All"], "sheet": "Top Interview" },
+        { "title": "Explain Indexing and its types (B-Tree, Hash)", "platform": "Theory", "url": "#", "rating": "Theory", "topic": "Performance", "companies": ["Amazon", "Google"], "sheet": "Top Interview" },
+        { "title": "What is a Transaction and Isolation Levels?", "platform": "Theory", "url": "#", "rating": "Theory", "topic": "Concurrency", "companies": ["All"], "sheet": "Top Interview" },
+        { "title": "Difference between DBMS and RDBMS", "platform": "Theory", "url": "#", "rating": "Theory", "topic": "Fundamentals", "companies": ["All"], "sheet": "Top Interview" },
+        { "title": "What is a Deadlock? How to prevent it?", "platform": "Theory", "url": "#", "rating": "Theory", "topic": "Concurrency", "companies": ["Amazon", "Microsoft"], "sheet": "Top Interview" },
+        { "title": "Explain CAP Theorem", "platform": "Theory", "url": "#", "rating": "Theory", "topic": "Distributed DB", "companies": ["Google", "Amazon"], "sheet": "Top Interview" }
       ]
     }
   ]

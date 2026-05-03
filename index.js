@@ -506,6 +506,17 @@ function attachHandlers() {
       const piEl = document.getElementById(target.dataset.piid);
       if (piEl) piEl.classList.toggle("done", target.checked);
       updatePrereqProgress();
+    } else if (target.classList.contains("sheets-cb")) {
+      // Toggle done style on the row
+      const row = target.closest(".sheets-q-row");
+      if (row) {
+        row.classList.toggle("sheets-q-done", target.checked);
+        const titleEl = row.querySelector(".pq-title");
+        if (titleEl) titleEl.classList.toggle("pq-title-done", target.checked);
+        const prefix = target.dataset.prefix;
+        if (prefix === 'dbms') updateDbmsTracker();
+        else updateSheetsTracker();
+      }
     } else {
       updateDayProgress(id);
       updateStats();
@@ -626,9 +637,13 @@ async function init() {
 
 function renderSheetsContent() {
   if (!SHEETS_DATA || !SHEETS_DATA.categories) return `<div class="prereq-hero"><div class="prereq-hero__text"><h2>Sheets Practice</h2><p>Data not available.</p></div></div>`;
-  
+
   const totalQuestions = SHEETS_DATA.categories.reduce((acc, cat) => acc + cat.questions.length, 0);
-  
+  const doneQuestions = SHEETS_DATA.categories.reduce((acc, cat) => {
+    return acc + cat.questions.filter((_, idx) => !!state[`sheet_${cat.id}_${idx}`]).length;
+  }, 0);
+  const overallPct = totalQuestions === 0 ? 0 : Math.round((doneQuestions / totalQuestions) * 100);
+
   return `
     <div class="prereq-hero">
       <div class="prereq-hero__text">
@@ -636,25 +651,76 @@ function renderSheetsContent() {
         <h2 class="prereq-title">Popular Practice Sheets</h2>
         <p class="prereq-sub">Curated ${totalQuestions} questions from Top Sheets (CF Ladder, Striver's, NeetCode, Blind 75, Love Babbar).</p>
       </div>
+      <div class="prereq-progress-wrap">
+        <div class="prereq-progress-label">
+          <span id="sheetsDone">${doneQuestions}</span> / <span id="sheetsTotal">${totalQuestions}</span> solved
+        </div>
+        <div class="bar"><div class="bar__fill" id="sheetsBar" style="width:${overallPct}%"></div></div>
+        <div class="prereq-pct" id="sheetsPct">${overallPct}%</div>
+      </div>
     </div>
-    <div class="prereq-grid" style="grid-template-columns: 1fr;">
+    <div class="sheets-filter-bar" id="sheetsFilterBar">
+      <button class="sheets-filter active" data-filter="all" onclick="filterSheets(this,'all')">All</button>
+      <button class="sheets-filter" data-filter="Easy" onclick="filterSheets(this,'Easy')">🟢 Easy</button>
+      <button class="sheets-filter" data-filter="Medium" onclick="filterSheets(this,'Medium')">🟡 Medium</button>
+      <button class="sheets-filter" data-filter="Hard" onclick="filterSheets(this,'Hard')">🔴 Hard</button>
+      <button class="sheets-filter" data-filter="LC" onclick="filterSheets(this,'LC')">LC Only</button>
+      <button class="sheets-filter" data-filter="CF" onclick="filterSheets(this,'CF')">CF Only</button>
+    </div>
+    <div class="prereq-grid" style="grid-template-columns: 1fr;" id="sheetsCategoryGrid">
       ${SHEETS_DATA.categories.map(cat => renderCategoryList(cat, 'sheet')).join("")}
     </div>
   `;
 }
 
+function filterSheets(btn, filter) {
+  document.querySelectorAll('.sheets-filter').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.sheets-q-row').forEach(row => {
+    if (filter === 'all') { row.style.display = ''; return; }
+    if (filter === 'LC') { row.style.display = row.dataset.platform === 'LC' ? '' : 'none'; return; }
+    if (filter === 'CF') { row.style.display = row.dataset.platform === 'CF' ? '' : 'none'; return; }
+    // Easy / Medium / Hard
+    const lcRating = row.dataset.lcrating;
+    const cfTag = row.dataset.cftag;
+    const platform = row.dataset.platform;
+    let match = false;
+    if (platform === 'LC') match = lcRating === filter;
+    else if (platform === 'CF') match = cfTag === filter;
+    row.style.display = match ? '' : 'none';
+  });
+}
+
 function renderDbmsContent() {
   if (!DBMS_DATA || !DBMS_DATA.categories) return `<div class="prereq-hero"><div class="prereq-hero__text"><h2>DBMS Practice</h2><p>Data not available.</p></div></div>`;
-  
+
   const totalQuestions = DBMS_DATA.categories.reduce((acc, cat) => acc + cat.questions.length, 0);
-  
+  const doneQuestions = DBMS_DATA.categories.reduce((acc, cat) => {
+    return acc + cat.questions.filter((_, idx) => !!state[`dbms_${cat.id}_${idx}`]).length;
+  }, 0);
+  const overallPct = totalQuestions === 0 ? 0 : Math.round((doneQuestions / totalQuestions) * 100);
+
   return `
     <div class="prereq-hero">
       <div class="prereq-hero__text">
-        <div class="prereq-badge">DBMS & SQL</div>
+        <div class="prereq-badge">DBMS &amp; SQL</div>
         <h2 class="prereq-title">DBMS Interview Prep</h2>
-        <p class="prereq-sub">Curated ${totalQuestions} SQL queries and Core DBMS concepts.</p>
+        <p class="prereq-sub">Curated ${totalQuestions} LeetCode SQL problems &amp; Core DBMS concepts — from SQL 50, Top Interview 150.</p>
       </div>
+      <div class="prereq-progress-wrap">
+        <div class="prereq-progress-label">
+          <span id="dbmsDone">${doneQuestions}</span> / <span id="dbmsTotal">${totalQuestions}</span> solved
+        </div>
+        <div class="bar"><div class="bar__fill" id="dbmsBar" style="width:${overallPct}%"></div></div>
+        <div class="prereq-pct" id="dbmsPct">${overallPct}%</div>
+      </div>
+    </div>
+    <div class="sheets-filter-bar">
+      <button class="sheets-filter active" onclick="filterDbms(this,'all')">All</button>
+      <button class="sheets-filter" onclick="filterDbms(this,'Easy')">🟢 Easy</button>
+      <button class="sheets-filter" onclick="filterDbms(this,'Medium')">🟡 Medium</button>
+      <button class="sheets-filter" onclick="filterDbms(this,'Hard')">🔴 Hard</button>
+      <button class="sheets-filter" onclick="filterDbms(this,'Theory')">📚 Theory</button>
     </div>
     <div class="prereq-grid" style="grid-template-columns: 1fr;">
       ${DBMS_DATA.categories.map(cat => renderCategoryList(cat, 'dbms')).join("")}
@@ -662,39 +728,91 @@ function renderDbmsContent() {
   `;
 }
 
+function filterDbms(btn, filter) {
+  // Only affect buttons within the same filter bar
+  btn.closest('.sheets-filter-bar').querySelectorAll('.sheets-filter').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  // Scope to DBMS rows only (data-prefix=dbms)
+  document.querySelectorAll('.sheets-q-row[data-prefix="dbms"]').forEach(row => {
+    if (filter === 'all') { row.style.display = ''; return; }
+    row.style.display = row.dataset.lcrating === filter ? '' : 'none';
+  });
+}
+
+function updateDbmsTracker() {
+  if (!DBMS_DATA || !DBMS_DATA.categories) return;
+  let total = 0, done = 0;
+  DBMS_DATA.categories.forEach(cat => {
+    const catDone = cat.questions.filter((_, idx) => !!state[`dbms_${cat.id}_${idx}`]).length;
+    total += cat.questions.length;
+    done += catDone;
+    const pct = cat.questions.length === 0 ? 0 : Math.round((catDone / cat.questions.length) * 100);
+    const doneEl = document.getElementById(`catDone_dbms_${cat.id}`);
+    const barEl = document.getElementById(`catBar_dbms_${cat.id}`);
+    if (doneEl) doneEl.textContent = `${catDone}/${cat.questions.length}`;
+    if (barEl) barEl.style.width = `${pct}%`;
+  });
+  const overallPct = total === 0 ? 0 : Math.round((done / total) * 100);
+  const doneEl = document.getElementById('dbmsDone');
+  const totalEl = document.getElementById('dbmsTotal');
+  const barEl = document.getElementById('dbmsBar');
+  const pctEl = document.getElementById('dbmsPct');
+  if (doneEl) doneEl.textContent = done;
+  if (totalEl) totalEl.textContent = total;
+  if (barEl) barEl.style.width = `${overallPct}%`;
+  if (pctEl) pctEl.textContent = `${overallPct}%`;
+}
+
+function cfTagLabel(q) {
+  // Use explicit cfTag field if present, else derive from rating
+  if (q.cfTag) return q.cfTag;
+  const r = parseInt(q.rating, 10);
+  if (isNaN(r)) return 'Unrated';
+  if (r < 1200) return 'Easy';
+  if (r < 1600) return 'Medium';
+  if (r < 2000) return 'Hard';
+  return 'Expert';
+}
+
 function renderCategoryList(category, prefix) {
   const diffColor = { Easy: "pq-easy", Medium: "pq-med", Hard: "pq-hard", Theory: "pq-med" };
-  const cfColor = (rating) => {
-    const r = parseInt(rating, 10);
-    if (isNaN(r)) return "pq-cf";
-    if (r < 1200) return "pq-cf pq-cf-easy";
-    if (r < 1600) return "pq-cf pq-cf-med";
-    if (r < 2000) return "pq-cf pq-cf-hard";
-    return "pq-cf pq-cf-expert";
-  };
+  const cfTagColor = { Easy: "pq-cf pq-cf-easy", Medium: "pq-cf pq-cf-med", Hard: "pq-cf pq-cf-hard", Expert: "pq-cf pq-cf-expert", Unrated: "pq-cf" };
+
+  const doneCat = category.questions.filter((_, idx) => !!state[`${prefix}_${category.id}_${idx}`]).length;
 
   const rows = category.questions.map((q, idx) => {
     const isLC = q.platform === "LC";
     const isCF = q.platform === "CF";
     let badge = "";
-    if (isLC) badge = `<span class="pq-badge ${diffColor[q.rating] || "pq-med"}">${q.rating}</span>`;
-    else if (isCF) badge = `<span class="pq-badge ${cfColor(q.rating)}">CF ${q.rating}</span>`;
-    else badge = `<span class="pq-badge pq-med">${q.rating}</span>`;
-    
+    if (isLC) {
+      badge = `<span class="pq-badge ${diffColor[q.rating] || "pq-med"}">${q.rating}</span>`;
+    } else if (isCF) {
+      const tag = cfTagLabel(q);
+      const tagCls = cfTagColor[tag] || "pq-cf";
+      badge = `<span class="pq-badge ${tagCls}" title="CF Rating: ${q.rating}">${tag} <span style="opacity:0.7;font-size:9px">CF ${q.rating}</span></span>`;
+    } else {
+      badge = `<span class="pq-badge pq-med">${q.rating}</span>`;
+    }
+
     const icon = isLC ? "🟡" : (isCF ? "🔵" : "📗");
     const companies = q.companies && q.companies.length > 0
       ? q.companies.slice(0, 3).map((c) => `<span class="pq-company">${escapeHtml(c)}</span>`).join("")
       : "";
-    
+
     const sid = `${prefix}_${category.id}_${idx}`;
     const checked = state[sid] ? "checked" : "";
+    const isDone = !!state[sid];
+    const cfTag = isCF ? cfTagLabel(q) : '';
+    // For DBMS theory rows, use rating field as lcrating for filter purposes
+    const lcRatingAttr = isLC ? q.rating : (q.platform === 'Theory' ? q.rating : '');
 
     return `
-      <div class="pq-row" style="grid-template-columns: auto 22px 1fr auto;">
-        <input type="checkbox" class="prereq-cb" data-stateid="${sid}" ${checked}>
+      <div class="pq-row sheets-q-row${isDone ? ' sheets-q-done' : ''}" style="grid-template-columns: auto 22px 1fr auto;"
+           data-platform="${q.platform}" data-lcrating="${lcRatingAttr}" data-cftag="${cfTag}" data-prefix="${prefix}" data-sid="${sid}">
+        <input type="checkbox" class="prereq-cb sheets-cb" data-stateid="${sid}" data-catid="${prefix}_${category.id}" data-prefix="${prefix}" ${checked}>
         <span class="pq-icon">${icon}</span>
         <a class="pq-info" href="${escapeHtml(q.url)}" target="_blank" rel="noopener" style="text-decoration:none;">
-          <span class="pq-title">${escapeHtml(q.title)} <span style="color:#6ee7b7; font-weight:normal; font-size:10px; margin-left:8px;">[${escapeHtml(q.topic)}]</span></span>
+          <span class="pq-title${isDone ? ' pq-title-done' : ''}">${escapeHtml(q.title)} <span class="pq-topic-tag">[${escapeHtml(q.topic)}]</span></span>
           <span class="pq-meta">${companies} <span class="pq-company" style="border-color:#4c1d95; color:#a78bfa;">${escapeHtml(q.sheet)}</span></span>
         </a>
         <span class="pq-right">${badge}</span>
@@ -702,16 +820,49 @@ function renderCategoryList(category, prefix) {
     `;
   }).join("");
 
+  const catDoneId = `catDone_${prefix}_${category.id}`;
+  const catBarId = `catBar_${prefix}_${category.id}`;
+  const catPct = category.questions.length === 0 ? 0 : Math.round((doneCat / category.questions.length) * 100);
+
   return `
-    <div class="prereq-group" style="padding-bottom:12px;">
+    <div class="prereq-group" style="padding-bottom:12px;" id="catGroup_${prefix}_${category.id}">
       <div class="prereq-group__head">
         <span class="prereq-group__icon">${category.icon}</span>
         <span class="prereq-group__title">${escapeHtml(category.title)}</span>
-        <span class="prereq-group__count">${category.questions.length} questions</span>
+        <div style="display:flex;align-items:center;gap:10px;margin-left:auto;">
+          <div style="width:80px;">
+            <div class="bar" style="height:5px;"><div class="bar__fill" id="${catBarId}" style="width:${catPct}%"></div></div>
+          </div>
+          <span class="prereq-group__count" id="${catDoneId}">${doneCat}/${category.questions.length}</span>
+        </div>
       </div>
       <div class="pq-list" style="padding:0 12px;">${rows}</div>
     </div>
   `;
+}
+
+function updateSheetsTracker() {
+  if (!SHEETS_DATA || !SHEETS_DATA.categories) return;
+  let total = 0, done = 0;
+  SHEETS_DATA.categories.forEach(cat => {
+    const catDone = cat.questions.filter((_, idx) => !!state[`sheet_${cat.id}_${idx}`]).length;
+    total += cat.questions.length;
+    done += catDone;
+    const pct = cat.questions.length === 0 ? 0 : Math.round((catDone / cat.questions.length) * 100);
+    const doneEl = document.getElementById(`catDone_sheet_${cat.id}`);
+    const barEl = document.getElementById(`catBar_sheet_${cat.id}`);
+    if (doneEl) doneEl.textContent = `${catDone}/${cat.questions.length}`;
+    if (barEl) barEl.style.width = `${pct}%`;
+  });
+  const overallPct = total === 0 ? 0 : Math.round((done / total) * 100);
+  const doneEl = document.getElementById('sheetsDone');
+  const totalEl = document.getElementById('sheetsTotal');
+  const barEl = document.getElementById('sheetsBar');
+  const pctEl = document.getElementById('sheetsPct');
+  if (doneEl) doneEl.textContent = done;
+  if (totalEl) totalEl.textContent = total;
+  if (barEl) barEl.style.width = `${overallPct}%`;
+  if (pctEl) pctEl.textContent = `${overallPct}%`;
 }
 
 init();
